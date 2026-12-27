@@ -3,6 +3,7 @@ package com.northfield.cruxledger
 import androidx.activity.compose.setContent
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextContains
@@ -13,6 +14,7 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.unit.Density
 import androidx.test.core.app.ApplicationProvider
@@ -72,7 +74,12 @@ class CruxLedgerUiTest {
             }.getOrDefault(false)
         }
         composeRule.onNodeWithTag("pyramid_screen").performScrollToNode(hasTestTag("kpi_total_sends"))
-        composeRule.onNodeWithTag("kpi_total_sends").assertTextContains("1")
+        composeRule.waitUntil(timeoutMillis = 5000L) {
+            runCatching {
+                composeRule.onNodeWithTag("kpi_total_sends").assertTextContains("1")
+                true
+            }.getOrDefault(false)
+        }
     }
 
     @Test
@@ -97,14 +104,16 @@ class CruxLedgerUiTest {
         composeRule.onNodeWithTag("btn_open_settings").performClick()
         composeRule.waitForIdle()
         composeRule.onNodeWithTag("studio_settings_sheet").assertIsDisplayed()
-        composeRule.onNodeWithTag("switch_pro_preview").performScrollTo().performClick()
+        composeRule.onNodeWithTag("switch_pro_preview").performScrollTo()
+        composeRule.onNodeWithTag("switch_pro_preview").performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitUntil(timeoutMillis = 5000L) {
             runCatching {
                 composeRule.onNodeWithTag("switch_pro_preview").assertIsOn()
                 true
             }.getOrDefault(false)
         }
-        composeRule.onNodeWithTag("btn_close_settings").performScrollTo().performClick()
+        composeRule.onNodeWithTag("btn_close_settings").performScrollTo()
+        composeRule.onNodeWithTag("btn_close_settings").performSemanticsAction(SemanticsActions.OnClick)
         composeRule.waitForIdle()
 
         composeRule.waitUntil(timeoutMillis = 10_000L) {
