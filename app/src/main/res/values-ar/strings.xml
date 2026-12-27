@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">هرم تسلق بدون إنترنت، مؤقت لوحة التعليق ولوحة بيتا</string>
+    <string name="nav_pyramid">الهرم</string>
+    <string name="nav_timer">لوحة التعليق</string>
+    <string name="nav_beta">لوحة بيتا</string>
+    <string name="action_studio_settings">إعدادات الاستوديو</string>
+    <string name="action_upgrade_pro">برو</string>
+    <string name="tier_badge_free">مجاني</string>
+    <string name="tier_badge_pro">برو</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">لوحة التعليق</string>
+    <string name="shortcut_start_timer_long">بدء مؤقت لوحة التعليق</string>
+    <string name="shortcut_log_send_short">تسجيل الصعود</string>
+    <string name="shortcut_log_send_long">تسجيل صعود التسلق</string>
+    <string name="widget_description">درجة كثافة هرم الدرجات، أعلى درجة وإجمالي الصعود</string>
+    <string name="widget_density_label">الكثافة</string>
+    <string name="widget_sends_label">الصعود</string>
+    <string name="widget_apex_label">القمة</string>
+    <string name="widget_open_cta">فتح السجل</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">هرم الدرجات</string>
+    <string name="pyramid_density_score">كثافة الهرم</string>
+    <string name="pyramid_apex_grade">درجة القمة</string>
+    <string name="pyramid_total_sends">إجمالي الصعود</string>
+    <string name="pyramid_base_ratio">نسبة القاعدة</string>
+    <string name="pyramid_balance_healthy">أساس متوازن</string>
+    <string name="pyramid_balance_top_heavy">بناء حجم القاعدة</string>
+    <string name="pyramid_scale_v">مقياس V</string>
+    <string name="pyramid_scale_font">فونت</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">بولدر</string>
+    <string name="pyramid_discipline_sport">رياضي</string>
+    <string name="pyramid_clear_filter">إظهار كل الدرجات</string>
+    <string name="pyramid_filter_active">تمت التصفية: %1$s</string>
+    <string name="pyramid_log_send_cta">تسجيل الصعود</string>
+    <string name="pyramid_recent_sends">سجل الصعود</string>
+    <string name="pyramid_empty_title">لم يتم تسجيل أي صعود بعد</string>
+    <string name="pyramid_empty_body">سجل صعودك الأول للببولدر أو التسلق الرياضي لتشكيل هرم الدرجات ونسبة القاعدة إلى القمة.</string>
+    <string name="pyramid_season_compare_title">مقارنة المواسم (برو)</string>
+    <string name="pyramid_season_current">الـ 90 يوماً الحالية: %1$d صعود</string>
+    <string name="pyramid_season_previous">الـ 90 يوماً السابقة: %1$d صعود</string>
+    <string name="pyramid_season_locked">افتح دلتا الهرم لعدة مواسم وملف PDF في إصدار برو</string>
+    <string name="pyramid_grade_equiv">المكافئ: %1$s</string>
+    <string name="pyramid_delete_confirm_title">حذف الصعود؟</string>
+    <string name="pyramid_delete_confirm_body">هل تريد إزالة %1$s (%2$s) من سجل الهرم المحلي الخاص بك؟</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_close">إغلاق</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">تسجيل صعود جديد</string>
+    <string name="log_send_route_label">اسم المسار أو البولدر</string>
+    <string name="log_send_route_hint">مثال: Midnight Lightning</string>
+    <string name="log_send_crag_label">المنحدر أو الصالة الرياضية</string>
+    <string name="log_send_crag_hint">مثال: Camp 4 / صالة رياضية محلية</string>
+    <string name="log_send_grade_label">الدرجة</string>
+    <string name="log_send_style_label">أسلوب الصعود</string>
+    <string name="log_send_attempts_label">المحاولات</string>
+    <string name="log_send_notes_label">ملاحظات بيتا</string>
+    <string name="style_onsight">أونسايت</string>
+    <string name="style_flash">فلاش</string>
+    <string name="style_redpoint">ريدبوينت</string>
+    <string name="style_repeat">تكرار</string>
+    <string name="validation_route_required">أدخل اسم المسار أو البولدر</string>
+    <string name="msg_send_saved">تم تسجيل الصعود في الهرم</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">استوديو لوحة التعليق</string>
+    <string name="timer_phase_idle">جاهز</string>
+    <string name="timer_phase_prep">استعداد</string>
+    <string name="timer_phase_hang">تعليق</string>
+    <string name="timer_phase_rest">راحة</string>
+    <string name="timer_phase_set_rest">راحة المجموعة</string>
+    <string name="timer_phase_completed">مكتمل</string>
+    <string name="timer_rep_counter">التكرار %1$d/%2$d · المجموعة %3$d/%4$d</string>
+    <string name="timer_btn_start">بدء</string>
+    <string name="timer_btn_pause">إيقاف مؤقت</string>
+    <string name="timer_btn_resume">استئناف</string>
+    <string name="timer_btn_skip">تخطي</string>
+    <string name="timer_btn_reset">إعادة تعيين</string>
+    <string name="timer_protocols_heading">البروتوكولات</string>
+    <string name="timer_custom_protocol_cta">مخصص جديد</string>
+    <string name="timer_protocol_summary">%1$ds تعليق / %2$ds راحة · %3$d تكرار × %4$d مجموعة</string>
+    <string name="timer_edge_matrix_title" formatted="false">عمق الحافة و مصفوفة حمولة % من وزن الجسم (برو)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">تتبع تقدم الحافة 20مم/15مم/10مم وأهداف نسبة وزن الجسم المضافة في برو</string>
+    <string name="timer_edge_depth_mm">الحافة: %1$d مم</string>
+    <string name="timer_added_load_kg">الحمولة المضافة: %1$.1f كجم (%2$d%% من وزن الجسم)</string>
+    <string name="timer_custom_sheet_title">إنشاء بروتوكول مخصص</string>
+    <string name="timer_custom_name">اسم البروتوكول</string>
+    <string name="timer_custom_hang_s">تعليق (ثانية)</string>
+    <string name="timer_custom_rest_s">راحة (ثانية)</string>
+    <string name="timer_custom_reps">التكرارات / المجموعة</string>
+    <string name="timer_custom_sets">المجموعات</string>
+    <string name="timer_custom_set_rest_s">راحة المجموعة (ثانية)</string>
+    <string name="timer_custom_edge_mm">عمق الحافة (مم)</string>
+    <string name="timer_notif_channel">مؤقت لوحة التعليق</string>
+    <string name="timer_notif_channel_desc">عد تنازلي لمكرر لوحة التعليق المباشر وعناصر التحكم في شاشة القفل</string>
+    <string name="timer_notif_stop">إيقاف</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">لوحة صور بيتا</string>
+    <string name="beta_pick_photo">اختيار صورة الجدار</string>
+    <string name="beta_sample_wall">جدار عينة</string>
+    <string name="beta_save_markup">حفظ بيتا</string>
+    <string name="beta_undo_marker">تراجع</string>
+    <string name="beta_clear_markers">مسح</string>
+    <string name="beta_reset_zoom">إعادة ضبط العرض</string>
+    <string name="beta_role_hand">يد</string>
+    <string name="beta_role_foot">قدم</string>
+    <string name="beta_role_crux">العقدة (Crux)</string>
+    <string name="beta_role_finish">النهاية</string>
+    <string name="beta_hint_tap">انقر على الجدار لوضع مسكات مرقمة · قرص للتكبير</string>
+    <string name="beta_saved_count">تم وضع علامة على %1$d مسكة</string>
+    <string name="beta_saved_sheets_title">لوحات بيتا المحفوظة</string>
+    <string name="beta_sheet_name_label">عنوان المشكلة</string>
+    <string name="beta_ai_coach_title">مدرب المسكات والتسلسل بالذكاء الاصطناعي</string>
+    <string name="beta_ai_analyze_cta">تحليل التسلسل</string>
+    <string name="beta_ai_analyzing">جاري تحليل المسكات وخط بيتا…</string>
+    <string name="beta_ai_locked">افتح تحليل مسكات Gemini Vision وتدريب تسلسل العقد الصعبة في برو</string>
+    <string name="beta_ai_suggested_grade">الدرجة المقترحة: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">تركيز التدريب: %1$s</string>
+    <string name="beta_msg_saved">تم حفظ تخطيط بيتا محلياً</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">الاستوديو والنسخ الاحتياطي</string>
+    <string name="settings_section_appearance">المظهر والقياسات</string>
+    <string name="settings_dynamic_color">لون Material You الديناميكي</string>
+    <string name="settings_default_scale">نظام الدرجات الافتراضي</string>
+    <string name="settings_audio_cues">إشارات نغمة لوحة التعليق</string>
+    <string name="settings_keep_screen_on">إبقاء الشاشة مضاءة أثناء المؤقت</string>
+    <string name="settings_body_weight">وزن الجسم (كجم)</string>
+    <string name="settings_section_export">النسخ الاحتياطي بدون إنترنت والملف التعريفي</string>
+    <string name="settings_export_csv">تصدير سجلات الصعود CSV</string>
+    <string name="settings_export_json">تصدير النسخ الاحتياطي JSON</string>
+    <string name="settings_import_json">استيراد النسخ الاحتياطي JSON</string>
+    <string name="settings_export_pdf">تصدير ملف صعود برو PDF</string>
+    <string name="settings_section_cloud">المزامنة السحابية (اختياري لبرو)</string>
+    <string name="settings_cloud_signed_out">وضع عدم الاتصال فقط. تسجيل الدخول الاختياري بـ Google ينسخ سجلات الصعود ولوحات بيتا احتياطياً.</string>
+    <string name="settings_cloud_sign_in">تسجيل الدخول باستخدام Google</string>
+    <string name="settings_cloud_sync_now">مزامنة الآن</string>
+    <string name="settings_cloud_sign_out">تسجيل الخروج</string>
+    <string name="settings_section_qa">الاشتراك ومعاينة ضمان الجودة</string>
+    <string name="settings_pro_preview_toggle">اختبار معاينة برو (ضمان الجودة بدون إنترنت)</string>
+    <string name="settings_privacy_policy">سياسة الخصوصية</string>
+    <string name="msg_export_success">تم حفظ التصدير: %1$s</string>
+    <string name="msg_import_success">تم استيراد %1$d سجل</string>
+    <string name="msg_cloud_unavailable">تتطلب المزامنة السحابية تسجيل الدخول بـ Google الشبكة</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">تدرب بذكاء أكبر مع تحليل مسارات الذكاء الاصطناعي، والمزامنة السحابية المشفرة، وملفات PDF الموسمية، ومصفوفات عمق الحافة.</string>
+    <string name="paywall_feature_ai">مدرب المسكات وتسلل العقد الصعبة بالذكاء الاصطناعي (Gemini Vision)</string>
+    <string name="paywall_feature_sync">مزامنة سحابية Firebase متعددة الأجهزة والنسخ الاحتياطي</string>
+    <string name="paywall_feature_pdf">تصدير تدريب موسمي وملف صعود PDF</string>
+    <string name="paywall_feature_matrix" formatted="false">مصفوفة تقدم عمق الحافة والوزن المضاف بالنسبة لوزن الجسم</string>
+    <string name="paywall_plan_monthly">شهري</string>
+    <string name="paywall_price_monthly">$4.99 / شهرياً</string>
+    <string name="paywall_plan_yearly">سنوي · القيمة الأفضل</string>
+    <string name="paywall_price_yearly">$34.99 / سنوياً</string>
+    <string name="paywall_plan_lifetime">فتح مدى الحياة</string>
+    <string name="paywall_price_lifetime">$59.99 مرة واحدة</string>
+    <string name="paywall_subscribe_cta">المتابعة باختيار الخطة</string>
+    <string name="paywall_restore_cta">استعادة المشتريات</string>
+    <string name="paywall_active_status">CruxLedger Pro مفعل</string>
+    <string name="paywall_billing_unavailable">خدمة الفواتير غير متوفرة بدون إنترنت — استخدم معاينة برو في إعدادات الاستوديو لاختبار ميزات برو.</string>
+</resources>

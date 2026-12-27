@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">오프라인 클라이밍 피라미드, 행보드 타이머 및 무브 캔버스</string>
+    <string name="nav_pyramid">피라미드</string>
+    <string name="nav_timer">행보드</string>
+    <string name="nav_beta">무브 캔버스</string>
+    <string name="action_studio_settings">스튜디오 설정</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">FREE</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">행보드</string>
+    <string name="shortcut_start_timer_long">행보드 타이머 시작</string>
+    <string name="shortcut_log_send_short">완등 기록</string>
+    <string name="shortcut_log_send_long">클라이밍 완등 기록</string>
+    <string name="widget_description">그레이드 피라미드 밀도 점수, 최고 등급 및 총 완등 횟수</string>
+    <string name="widget_density_label">밀도</string>
+    <string name="widget_sends_label">완등</string>
+    <string name="widget_apex_label">최고점</string>
+    <string name="widget_open_cta">원장 열기</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">그레이드 피라미드</string>
+    <string name="pyramid_density_score">피라미드 밀도</string>
+    <string name="pyramid_apex_grade">최고 등급</string>
+    <string name="pyramid_total_sends">총 완등 수</string>
+    <string name="pyramid_base_ratio">베이스 비율</string>
+    <string name="pyramid_balance_healthy">균형 잡힌 기반</string>
+    <string name="pyramid_balance_top_heavy">베이스 볼륨을 늘리세요</string>
+    <string name="pyramid_scale_v">V-스케일</string>
+    <string name="pyramid_scale_font">Font</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">볼더링</string>
+    <string name="pyramid_discipline_sport">스포츠</string>
+    <string name="pyramid_clear_filter">모든 등급 표시</string>
+    <string name="pyramid_filter_active">필터됨: %1$s</string>
+    <string name="pyramid_log_send_cta">완등 기록</string>
+    <string name="pyramid_recent_sends">완등 원장</string>
+    <string name="pyramid_empty_title">아직 기록된 완등이 없습니다</string>
+    <string name="pyramid_empty_body">첫 볼더 또는 스포츠 완등을 기록하여 그레이드 피라미드와 베이스-에이펙스 비율을 구성하세요.</string>
+    <string name="pyramid_season_compare_title">시즌 비교 (Pro)</string>
+    <string name="pyramid_season_current">최근 90일: %1$d 완등</string>
+    <string name="pyramid_season_previous">이전 90일: %1$d 완등</string>
+    <string name="pyramid_season_locked">Pro에서 멀티 시즌 피라미드 차이 및 PDF 상세 리포트 잠금 해제</string>
+    <string name="pyramid_grade_equiv">동급: %1$s</string>
+    <string name="pyramid_delete_confirm_title">완등을 삭제하시겠습니까?</string>
+    <string name="pyramid_delete_confirm_body">로컬 피라미드 원장에서 %1$s (%2$s)을(를) 삭제하시겠습니까?</string>
+    <string name="action_delete">삭제</string>
+    <string name="action_cancel">취소</string>
+    <string name="action_save">저장</string>
+    <string name="action_close">닫기</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">새 완등 기록</string>
+    <string name="log_send_route_label">루트 또는 문제 이름</string>
+    <string name="log_send_route_hint">예: Midnight Lightning</string>
+    <string name="log_send_crag_label">암장 또는 실내 센터</string>
+    <string name="log_send_crag_hint">예: Camp 4 / 로컬 센터</string>
+    <string name="log_send_grade_label">등급</string>
+    <string name="log_send_style_label">완등 스타일</string>
+    <string name="log_send_attempts_label">시도 횟수</string>
+    <string name="log_send_notes_label">무브 메모</string>
+    <string name="style_onsight">온사이트</string>
+    <string name="style_flash">플래시</string>
+    <string name="style_redpoint">레드포인트</string>
+    <string name="style_repeat">반복 등반</string>
+    <string name="validation_route_required">루트 또는 문제 이름을 입력하세요</string>
+    <string name="msg_send_saved">완등이 피라미드에 기록되었습니다</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">행보드 스튜디오</string>
+    <string name="timer_phase_idle">준비 완료</string>
+    <string name="timer_phase_prep">준비</string>
+    <string name="timer_phase_hang">매달리기</string>
+    <string name="timer_phase_rest">휴식</string>
+    <string name="timer_phase_set_rest">세트 휴식</string>
+    <string name="timer_phase_completed">완료</string>
+    <string name="timer_rep_counter">반복 %1$d/%2$d · 세트 %3$d/%4$d</string>
+    <string name="timer_btn_start">시작</string>
+    <string name="timer_btn_pause">일시정지</string>
+    <string name="timer_btn_resume">재개</string>
+    <string name="timer_btn_skip">건너뛰기</string>
+    <string name="timer_btn_reset">초기화</string>
+    <string name="timer_protocols_heading">프로토콜</string>
+    <string name="timer_custom_protocol_cta">사용자 정의 생성</string>
+    <string name="timer_protocol_summary">%1$초 매달리기 / %2$초 휴식 · %3$d회 반복 × %4$d세트</string>
+    <string name="timer_edge_matrix_title" formatted="false">엣지 깊이 &amp; 중량 비율(%% BW) 매트릭스 (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">Pro에서 20mm/15mm/10mm 엣지 진행 상황 및 추가 중량(%% BW) 목표 추적</string>
+    <string name="timer_edge_depth_mm">엣지: %1$d mm</string>
+    <string name="timer_added_load_kg">추가 중량: %1$.1f kg (%2$d%% BW)</string>
+    <string name="timer_custom_sheet_title">사용자 정의 프로토콜 생성</string>
+    <string name="timer_custom_name">프로토콜 이름</string>
+    <string name="timer_custom_hang_s">매달리기 (초)</string>
+    <string name="timer_custom_rest_s">휴식 (초)</string>
+    <string name="timer_custom_reps">반복 / 세트</string>
+    <string name="timer_custom_sets">세트 수</string>
+    <string name="timer_custom_set_rest_s">세트 휴식 (초)</string>
+    <string name="timer_custom_edge_mm">엣지 깊이 (mm)</string>
+    <string name="timer_notif_channel">행보드 타이머</string>
+    <string name="timer_notif_channel_desc">실시간 행보드 리피터 카운트다운 및 잠금 화면 컨트롤</string>
+    <string name="timer_notif_stop">중지</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">무브 사진 캔버스</string>
+    <string name="beta_pick_photo">암벽 사진 선택</string>
+    <string name="beta_sample_wall">샘플 월</string>
+    <string name="beta_save_markup">무브 저장</string>
+    <string name="beta_undo_marker">실행 취소</string>
+    <string name="beta_clear_markers">지우기</string>
+    <string name="beta_reset_zoom">보기 재설정</string>
+    <string name="beta_role_hand">손</string>
+    <string name="beta_role_foot">발</string>
+    <string name="beta_role_crux">핵심</string>
+    <string name="beta_role_finish">완등</string>
+    <string name="beta_hint_tap">벽을 탭하여 번호가 매겨진 홀드 배치 · 핀치로 확대/축소</string>
+    <string name="beta_saved_count">%1$d개의 홀드 마크됨</string>
+    <string name="beta_saved_sheets_title">저장된 무브 시트</string>
+    <string name="beta_sheet_name_label">문제 제목</string>
+    <string name="beta_ai_coach_title">AI 홀드 &amp; 무브 코치</string>
+    <string name="beta_ai_analyze_cta">무브 분석</string>
+    <string name="beta_ai_analyzing">홀드 및 무브 라인 분석 중…</string>
+    <string name="beta_ai_locked">Pro에서 Gemini Vision 홀드 분석 및 핵심 무브 코칭 잠금 해제</string>
+    <string name="beta_ai_suggested_grade">추천 등급: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">훈련 초점: %1$s</string>
+    <string name="beta_msg_saved">무브 마크업이 로컬에 저장되었습니다</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">스튜디오 &amp; 백업</string>
+    <string name="settings_section_appearance">외관 &amp; 그레이드 체계</string>
+    <string name="settings_dynamic_color">Material You 다이나믹 컬러</string>
+    <string name="settings_default_scale">기본 그레이드 시스템</string>
+    <string name="settings_audio_cues">행보드 오디오 신호</string>
+    <string name="settings_keep_screen_on">타이머 실행 중 화면 켜기 유지</string>
+    <string name="settings_body_weight">체중 (kg)</string>
+    <string name="settings_section_export">오프라인 백업 &amp; 리포트</string>
+    <string name="settings_export_csv">완등 CSV 내보내기</string>
+    <string name="settings_export_json">JSON 백업 내보내기</string>
+    <string name="settings_import_json">JSON 백업 가져오기</string>
+    <string name="settings_export_pdf">Pro 완등 상세 PDF 내보내기</string>
+    <string name="settings_section_cloud">클라우드 동기화 (Pro 옵션)</string>
+    <string name="settings_cloud_signed_out">오프라인 전용 모드. Google 로그인(선택 사항)으로 완등 데이터와 무브 시트가 백업됩니다.</string>
+    <string name="settings_cloud_sign_in">Google로 로그인</string>
+    <string name="settings_cloud_sync_now">지금 동기화</string>
+    <string name="settings_cloud_sign_out">로그아웃</string>
+    <string name="settings_section_qa">구독 &amp; QA 미리보기</string>
+    <string name="settings_pro_preview_toggle">Pro 미리보기 테스트 (오프라인 QA)</string>
+    <string name="settings_privacy_policy">개인정보 처리방침</string>
+    <string name="msg_export_success">내보내기 저장됨: %1$s</string>
+    <string name="msg_import_success">%1$d개의 레코드를 가져왔습니다</string>
+    <string name="msg_cloud_unavailable">클라우드 동기화에는 Google 로그인과 네트워크가 필요합니다</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">AI 루트 분석, 암호화된 클라우드 동기화, 시즌 PDF 상세 정보, 엣지 매트릭스로 더 스마트하게 훈련하세요.</string>
+    <string name="paywall_feature_ai">AI 홀드 &amp; 핵심 무브 코치 (Gemini Vision)</string>
+    <string name="paywall_feature_sync">멀티 기기 Firebase 클라우드 동기화 &amp; 백업</string>
+    <string name="paywall_feature_pdf">시즌별 훈련 &amp; 완등 상세 PDF 내보내기</string>
+    <string name="paywall_feature_matrix" formatted="false">엣지 깊이 &amp; 추가 중량(%% BW) 진행 매트릭스</string>
+    <string name="paywall_plan_monthly">월간</string>
+    <string name="paywall_price_monthly">₩6,500 / 월</string>
+    <string name="paywall_plan_yearly">연간 · 베스트 가치</string>
+    <string name="paywall_price_yearly">₩49,000 / 년</string>
+    <string name="paywall_plan_lifetime">평생 이용</string>
+    <string name="paywall_price_lifetime">₩79,000 일회성</string>
+    <string name="paywall_subscribe_cta">선택한 플랜으로 계속</string>
+    <string name="paywall_restore_cta">구매 복원</string>
+    <string name="paywall_active_status">CruxLedger Pro가 활성화되었습니다</string>
+    <string name="paywall_billing_unavailable">오프라인 상태에서는 Google Play 결제를 사용할 수 없습니다. 스튜디오 설정의 QA Pro 미리보기에서 Pro 기능을 테스트해보세요.</string>
+</resources>

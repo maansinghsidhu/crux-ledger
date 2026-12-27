@@ -1,0 +1,13 @@
+CruxLedger ist ein Offline-Klettertagebuch mit Gradpyramide, Hangboard-Repeater-Timer und Beta-Foto-Studio für Boulderer und Sportkletterer.
+
+KOSTENLOSE KERNFUNKTIONEN (100% Offline, ohne Zwangsanmeldung, werbefrei)
+• Interaktive Gradpyramide: Trage Begehungen in V-Scale (V0–V17), Font (4–9A) und YDS (5.6–5.15d) ein – mit gewichteter Pyramidendichte und Basis-Spitzen-Balance.
+• Hangboard-Audio-Timer: Kreidefreundlicher Bogen-Countdown mit Signaltönen, Sperrbildschirm-Steuerung, Wake-Lock, 7-3s/10-5s/Max-Hang-Presets und eigenem Intervall-Editor.
+• Beta-Foto-Canvas: Wandfotos per berechtigungsfreiem Android Photo Picker laden, zoomen und nummerierte Hand-, Fuß-, Crux- und Topgriffe samt Beta-Linien zeichnen.
+• App-Shortcuts & Startbildschirm-Widget: Direkt in Timer oder Begehung springen und Pyramidendichte am Homescreen ablesen.
+• Offene Backups: Formelsicherer CSV-Export und JSON-Sicherung jederzeit.
+
+CRUXLEDGER PRO (Optionales Upgrade)
+• KI-Griff- & Sequenz-Coach (Gemini Vision): Foto- und Griffanalyse mit Grad- und Trainingsempfehlung.
+• Cloud-Sync: Optionaler Google-Login mit mandantenisolierter Firestore-Sicherung.
+• Saison-Dossier als PDF & Leistenbreiten-Matrix (% Körpergewicht).

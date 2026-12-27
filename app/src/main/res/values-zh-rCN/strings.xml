@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">离线攀岩等级金字塔、挂板计时器与线路图解画布</string>
+    <string name="nav_pyramid">金字塔</string>
+    <string name="nav_timer">挂板训练</string>
+    <string name="nav_beta">线路画布</string>
+    <string name="action_studio_settings">工作室设置</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">FREE</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">挂板训练</string>
+    <string name="shortcut_start_timer_long">开始挂板计时器</string>
+    <string name="shortcut_log_send_short">记录完登</string>
+    <string name="shortcut_log_send_long">记录攀岩完登</string>
+    <string name="widget_description">等级金字塔密度评分、最高难度及总完登数</string>
+    <string name="widget_density_label">密度</string>
+    <string name="widget_sends_label">完登</string>
+    <string name="widget_apex_label">巅峰</string>
+    <string name="widget_open_cta">打开台账</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">等级金字塔</string>
+    <string name="pyramid_density_score">金字塔密度</string>
+    <string name="pyramid_apex_grade">最高难度</string>
+    <string name="pyramid_total_sends">总完登数</string>
+    <string name="pyramid_base_ratio">基础比例</string>
+    <string name="pyramid_balance_healthy">结构均衡的基础</string>
+    <string name="pyramid_balance_top_heavy">请增加基础攀爬量</string>
+    <string name="pyramid_scale_v">V制 (V-Scale)</string>
+    <string name="pyramid_scale_font">Font制</string>
+    <string name="pyramid_scale_yds">YDS制</string>
+    <string name="pyramid_discipline_boulder">抱石</string>
+    <string name="pyramid_discipline_sport">难度</string>
+    <string name="pyramid_clear_filter">显示全部难度</string>
+    <string name="pyramid_filter_active">已筛选: %1$s</string>
+    <string name="pyramid_log_send_cta">记录完登</string>
+    <string name="pyramid_recent_sends">完登台账</string>
+    <string name="pyramid_empty_title">暂无完登记录</string>
+    <string name="pyramid_empty_body">记录您的第一个抱石或难度完登，构建您的等级金字塔与基础-巅峰比例。</string>
+    <string name="pyramid_season_compare_title">赛季对比 (Pro)</string>
+    <string name="pyramid_season_current">当前90天: %1$d 完登</string>
+    <string name="pyramid_season_previous">前期90天: %1$d 完登</string>
+    <string name="pyramid_season_locked">在 Pro 中解锁多赛季金字塔差异对比及 PDF 详细报告</string>
+    <string name="pyramid_grade_equiv">等效: %1$s</string>
+    <string name="pyramid_delete_confirm_title">删除完登记录？</string>
+    <string name="pyramid_delete_confirm_body">是否从本地金字塔台账中删除 %1$s (%2$s)？</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_close">关闭</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">记录新完登</string>
+    <string name="log_send_route_label">线路或抱石名称</string>
+    <string name="log_send_route_hint">例如: Midnight Lightning</string>
+    <string name="log_send_crag_label">岩场或攀岩馆</string>
+    <string name="log_send_crag_hint">例如: Camp 4 / 本地岩馆</string>
+    <string name="log_send_grade_label">难度</string>
+    <string name="log_send_style_label">完登风格</string>
+    <string name="log_send_attempts_label">尝试次数</string>
+    <string name="log_send_notes_label">线路笔记</string>
+    <string name="style_onsight">目视闪电 (Onsight)</string>
+    <string name="style_flash">闪攀 (Flash)</string>
+    <string name="style_redpoint">红点 (Redpoint)</string>
+    <string name="style_repeat">复攀 (Repeat)</string>
+    <string name="validation_route_required">请输入线路或抱石名称</string>
+    <string name="msg_send_saved">完登已记录至金字塔</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">挂板训练室</string>
+    <string name="timer_phase_idle">准备就绪</string>
+    <string name="timer_phase_prep">预备</string>
+    <string name="timer_phase_hang">挂板</string>
+    <string name="timer_phase_rest">休息</string>
+    <string name="timer_phase_set_rest">组间休息</string>
+    <string name="timer_phase_completed">已完成</string>
+    <string name="timer_rep_counter">次数 %1$d/%2$d · 组数 %3$d/%4$d</string>
+    <string name="timer_btn_start">开始</string>
+    <string name="timer_btn_pause">暂停</string>
+    <string name="timer_btn_resume">继续</string>
+    <string name="timer_btn_skip">跳过</string>
+    <string name="timer_btn_reset">重置</string>
+    <string name="timer_protocols_heading">训练方案</string>
+    <string name="timer_custom_protocol_cta">新建自定义</string>
+    <string name="timer_protocol_summary">%1$s秒挂板 / %2$s秒休息 · %3$d次 × %4$d组</string>
+    <string name="timer_edge_matrix_title" formatted="false">边缘深度 &amp; 负重百分比(%% BW)矩阵 (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">在 Pro 中追踪 20mm/15mm/10mm 边缘进阶及增重(%% BW)目标</string>
+    <string name="timer_edge_depth_mm">边缘深度: %1$d mm</string>
+    <string name="timer_added_load_kg">附加负重: %1$.1f kg (%2$d%% BW)</string>
+    <string name="timer_custom_sheet_title">创建自定义训练方案</string>
+    <string name="timer_custom_name">方案名称</string>
+    <string name="timer_custom_hang_s">挂板时间 (秒)</string>
+    <string name="timer_custom_rest_s">休息时间 (秒)</string>
+    <string name="timer_custom_reps">每组次数</string>
+    <string name="timer_custom_sets">总组数</string>
+    <string name="timer_custom_set_rest_s">组间休息 (秒)</string>
+    <string name="timer_custom_edge_mm">边缘深度 (mm)</string>
+    <string name="timer_notif_channel">挂板计时器</string>
+    <string name="timer_notif_channel_desc">实时挂板循环倒计时与锁屏控制器</string>
+    <string name="timer_notif_stop">停止</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">线路图解画布</string>
+    <string name="beta_pick_photo">选择岩壁照片</string>
+    <string name="beta_sample_wall">示例岩壁</string>
+    <string name="beta_save_markup">保存图解</string>
+    <string name="beta_undo_marker">撤销</string>
+    <string name="beta_clear_markers">清除</string>
+    <string name="beta_reset_zoom">重置视图</string>
+    <string name="beta_role_hand">手点</string>
+    <string name="beta_role_foot">脚点</string>
+    <string name="beta_role_crux">核心难点</string>
+    <string name="beta_role_finish">完登点</string>
+    <string name="beta_hint_tap">点击岩壁放置带编号的点位 · 双指缩放</string>
+    <string name="beta_saved_count">已标记 %1$d 个点位</string>
+    <string name="beta_saved_sheets_title">已保存的图解</string>
+    <string name="beta_sheet_name_label">问题标题</string>
+    <string name="beta_ai_coach_title">AI 点位 &amp; 核心序列教练</string>
+    <string name="beta_ai_analyze_cta">分析攀爬序列</string>
+    <string name="beta_ai_analyzing">正在分析点位与攀爬路线…</string>
+    <string name="beta_ai_locked">在 Pro 中解锁 Gemini Vision 点位分析与核心序列教练</string>
+    <string name="beta_ai_suggested_grade">建议难度: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">训练侧重点: %1$s</string>
+    <string name="beta_msg_saved">图解标记已本地保存</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">工作室 &amp; 备份</string>
+    <string name="settings_section_appearance">外观 &amp; 难度体系</string>
+    <string name="settings_dynamic_color">Material You 动态色彩</string>
+    <string name="settings_default_scale">默认难度系统</string>
+    <string name="settings_audio_cues">挂板声音提示</string>
+    <string name="settings_keep_screen_on">计时期间保持屏幕常亮</string>
+    <string name="settings_body_weight">体重 (kg)</string>
+    <string name="settings_section_export">离线备份 &amp; 报告</string>
+    <string name="settings_export_csv">导出完登 CSV</string>
+    <string name="settings_export_json">导出 JSON 备份</string>
+    <string name="settings_import_json">导入 JSON 备份</string>
+    <string name="settings_export_pdf">导出 Pro 完登详细 PDF</string>
+    <string name="settings_section_cloud">云端同步 (Pro 可选)</string>
+    <string name="settings_cloud_signed_out">仅离线模式。可选的 Google 登录可将完登数据与图解备份至云端。</string>
+    <string name="settings_cloud_sign_in">使用 Google 登录</string>
+    <string name="settings_cloud_sync_now">立即同步</string>
+    <string name="settings_cloud_sign_out">退出登录</string>
+    <string name="settings_section_qa">订阅 &amp; QA 预览</string>
+    <string name="settings_pro_preview_toggle">测试 Pro 预览 (离线 QA)</string>
+    <string name="settings_privacy_policy">隐私政策</string>
+    <string name="msg_export_success">已保存导出: %1$s</string>
+    <string name="msg_import_success">已导入 %1$d 条记录</string>
+    <string name="msg_cloud_unavailable">云端同步需要 Google 登录与网络连接</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">借助 AI 线路分析、加密云同步、赛季 PDF 报告及边缘矩阵，更科学地进行攀岩训练。</string>
+    <string name="paywall_feature_ai">AI 点位 &amp; 核心序列教练 (Gemini Vision)</string>
+    <string name="paywall_feature_sync">多设备 Firebase 云同步与备份</string>
+    <string name="paywall_feature_pdf">赛季训练与完登详细 PDF 导出</string>
+    <string name="paywall_feature_matrix" formatted="false">边缘深度 &amp; 增重(%% BW)进阶矩阵</string>
+    <string name="paywall_plan_monthly">月度订阅</string>
+    <string name="paywall_price_monthly">¥38 / 月</string>
+    <string name="paywall_plan_yearly">年度订阅 · 超值</string>
+    <string name="paywall_price_yearly">¥258 / 年</string>
+    <string name="paywall_plan_lifetime">永久买断</string>
+    <string name="paywall_price_lifetime">¥388 一次性买断</string>
+    <string name="paywall_subscribe_cta">使用所选方案继续</string>
+    <string name="paywall_restore_cta">恢复购买</string>
+    <string name="paywall_active_status">CruxLedger Pro 已激活</string>
+    <string name="paywall_billing_unavailable">离线状态下无法使用 Google Play 计费 — 请在工作室设置中使用 QA Pro 预览测试 Pro 功能。</string>
+</resources>

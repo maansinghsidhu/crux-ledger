@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">Çevrimdışı tırmanış piramidi, hangboard zamanlayıcısı &amp; beta tuvali</string>
+    <string name="nav_pyramid">Piramit</string>
+    <string name="nav_timer">Hangboard</string>
+    <string name="nav_beta">Beta Tuvali</string>
+    <string name="action_studio_settings">Stüdyo Ayarları</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">ÜCRETSİZ</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">Hangboard</string>
+    <string name="shortcut_start_timer_long">Hangboard Zamanlayıcısını Başlat</string>
+    <string name="shortcut_log_send_short">Derece Kaydet</string>
+    <string name="shortcut_log_send_long">Tırmanış Derecesi Kaydet</string>
+    <string name="widget_description">Piramit yoğunluk skoru, tepe derece &amp; toplam çıkışlar</string>
+    <string name="widget_density_label">Yoğunluk</string>
+    <string name="widget_sends_label">Çıkışlar</string>
+    <string name="widget_apex_label">Tepe</string>
+    <string name="widget_open_cta">Defteri Aç</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">Derece Piramidi</string>
+    <string name="pyramid_density_score">Piramit Yoğunluğu</string>
+    <string name="pyramid_apex_grade">Tepe Derece</string>
+    <string name="pyramid_total_sends">Toplam Çıkış</string>
+    <string name="pyramid_base_ratio">Taban Oranı</string>
+    <string name="pyramid_balance_healthy">Dengeli temel</string>
+    <string name="pyramid_balance_top_heavy">Temel hacmi oluştur</string>
+    <string name="pyramid_scale_v">V-Ölçeği</string>
+    <string name="pyramid_scale_font">Font</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">Bouldering</string>
+    <string name="pyramid_discipline_sport">Rota</string>
+    <string name="pyramid_clear_filter">Tüm dereceleri göster</string>
+    <string name="pyramid_filter_active">Filtrelenen: %1$s</string>
+    <string name="pyramid_log_send_cta">Derece Kaydet</string>
+    <string name="pyramid_recent_sends">Çıkış Defteri</string>
+    <string name="pyramid_empty_title">Henüz çıkış kaydedilmedi</string>
+    <string name="pyramid_empty_body">Derece piramidinizi ve taban-tepe oranınızı şekillendirmek için ilk bouldering veya rota çıkışınızı kaydedin.</string>
+    <string name="pyramid_season_compare_title">Sezon Karşılaştırması (Pro)</string>
+    <string name="pyramid_season_current">Mevcut 90g: %1$d çıkış</string>
+    <string name="pyramid_season_previous">Önceki 90g: %1$d çıkış</string>
+    <string name="pyramid_season_locked">Pro\'da çoklu sezon piramit farkını &amp; PDF dosyasını açın</string>
+    <string name="pyramid_grade_equiv">Karşılık: %1$s</string>
+    <string name="pyramid_delete_confirm_title">Çıkış silinsin mi?</string>
+    <string name="pyramid_delete_confirm_body">%1$s (%2$s) yerel piramit defterinizden silinsin mi?</string>
+    <string name="action_delete">Sil</string>
+    <string name="action_cancel">İptal</string>
+    <string name="action_save">Kaydet</string>
+    <string name="action_close">Kapat</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">Yeni Çıkış Kaydet</string>
+    <string name="log_send_route_label">Rota veya Boulder Adı</string>
+    <string name="log_send_route_hint">örn. Midnight Lightning</string>
+    <string name="log_send_crag_label">Kaya veya Salon</string>
+    <string name="log_send_crag_hint">örn. Camp 4 / Yerel Salon</string>
+    <string name="log_send_grade_label">Derece</string>
+    <string name="log_send_style_label">Çıkış Stili</string>
+    <string name="log_send_attempts_label">Denemeler</string>
+    <string name="log_send_notes_label">Beta Notları</string>
+    <string name="style_onsight">Onsight</string>
+    <string name="style_flash">Flash</string>
+    <string name="style_redpoint">Redpoint</string>
+    <string name="style_repeat">Tekrar</string>
+    <string name="validation_route_required">Bir rota veya boulder adı girin</string>
+    <string name="msg_send_saved">Çıkış piramide kaydedildi</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">Hangboard Stüdyosu</string>
+    <string name="timer_phase_idle">HAZIR</string>
+    <string name="timer_phase_prep">HAZIRLIK</string>
+    <string name="timer_phase_hang">ASIL</string>
+    <string name="timer_phase_rest">DİNLEN</string>
+    <string name="timer_phase_set_rest">SET DİNLENMESİ</string>
+    <string name="timer_phase_completed">TAMAMLANDI</string>
+    <string name="timer_rep_counter">Tekrar %1$d/%2$d · Set %3$d/%4$d</string>
+    <string name="timer_btn_start">Başlat</string>
+    <string name="timer_btn_pause">Duraklat</string>
+    <string name="timer_btn_resume">Devam Et</string>
+    <string name="timer_btn_skip">Atla</string>
+    <string name="timer_btn_reset">Sıfırla</string>
+    <string name="timer_protocols_heading">Protokoller</string>
+    <string name="timer_custom_protocol_cta">Yeni Özel</string>
+    <string name="timer_protocol_summary">%1$ds askı / %2$ds dinlenme · %3$d tekrar × %4$d set</string>
+    <string name="timer_edge_matrix_title" formatted="false">Çıta Derinliği &amp; % VKA Yük Matrisi (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">Pro\'da 20mm/15mm/10mm çıta ilerlemelerini ve eklenen % VKA hedeflerini takip edin</string>
+    <string name="timer_edge_depth_mm">Çıta: %1$d mm</string>
+    <string name="timer_added_load_kg">Eklenen Yük: %1$.1f kg (%2$d%% VKA)</string>
+    <string name="timer_custom_sheet_title">Özel Protokol Oluştur</string>
+    <string name="timer_custom_name">Protokol Adı</string>
+    <string name="timer_custom_hang_s">Asılı Kalma (sn)</string>
+    <string name="timer_custom_rest_s">Dinlenme (sn)</string>
+    <string name="timer_custom_reps">Tekrar / Set</string>
+    <string name="timer_custom_sets">Setler</string>
+    <string name="timer_custom_set_rest_s">Set Dinlenmesi (sn)</string>
+    <string name="timer_custom_edge_mm">Çıta Derinliği (mm)</string>
+    <string name="timer_notif_channel">Hangboard Zamanlayıcısı</string>
+    <string name="timer_notif_channel_desc">Canlı hangboard tekrar sayacı ve kilit ekranı kontrolleri</string>
+    <string name="timer_notif_stop">Durdur</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">Beta Fotoğraf Tuvali</string>
+    <string name="beta_pick_photo">Duvar Fotoğrafı Seç</string>
+    <string name="beta_sample_wall">Örnek Duvar</string>
+    <string name="beta_save_markup">Betayı Kaydet</string>
+    <string name="beta_undo_marker">Geri Al</string>
+    <string name="beta_clear_markers">Temizle</string>
+    <string name="beta_reset_zoom">Görünümü Sıfırla</string>
+    <string name="beta_role_hand">El</string>
+    <string name="beta_role_foot">Ayak</string>
+    <string name="beta_role_crux">Kritik Nokta</string>
+    <string name="beta_role_finish">Bitiş</string>
+    <string name="beta_hint_tap">Numaralı tutamaklar yerleştirmek için duvara dokunun · Yakınlaştırmak için sıkıştırın</string>
+    <string name="beta_saved_count">%1$d tutamak işaretlendi</string>
+    <string name="beta_saved_sheets_title">Kaydedilmiş Beta Sayfaları</string>
+    <string name="beta_sheet_name_label">Problem Başlığı</string>
+    <string name="beta_ai_coach_title">Yapay Zeka Tutamak &amp; Sekans Koçu</string>
+    <string name="beta_ai_analyze_cta">Sekansı Analiz Et</string>
+    <string name="beta_ai_analyzing">Tutamaklar &amp; beta çizgisi analiz ediliyor…</string>
+    <string name="beta_ai_locked">Pro\'da Gemini Vision tutamak dökümünü &amp; kritik nokta koçluğunu açın</string>
+    <string name="beta_ai_suggested_grade">Önerilen Derece: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">Antrenman Odak Noktası: %1$s</string>
+    <string name="beta_msg_saved">Beta işaretlemesi yerel olarak kaydedildi</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">Stüdyo &amp; Yedekleme</string>
+    <string name="settings_section_appearance">Görünüm &amp; Ölçekler</string>
+    <string name="settings_dynamic_color">Material You Dinamik Renk</string>
+    <string name="settings_default_scale">Varsayılan Derece Sistemi</string>
+    <string name="settings_audio_cues">Hangboard Ses Uyarıları</string>
+    <string name="settings_keep_screen_on">Zamanlayıcıda Ekranı Açık Tut</string>
+    <string name="settings_body_weight">Vücut Ağırlığı (kg)</string>
+    <string name="settings_section_export">Çevrimdışı Yedeklemeler &amp; Dosya</string>
+    <string name="settings_export_csv">CSV Çıkışlarını Dışarı Aktar</string>
+    <string name="settings_export_json">JSON Yedeğini Dışarı Aktar</string>
+    <string name="settings_import_json">JSON Yedeğini İçeri Aktar</string>
+    <string name="settings_export_pdf">Pro Çıkış Dosyası PDF\'ini Dışarı Aktar</string>
+    <string name="settings_section_cloud">Bulut Senkronizasyonu (İsteğe Bağlı Pro)</string>
+    <string name="settings_cloud_signed_out">Yalnızca çevrimdışı mod. İsteğe bağlı Google Girişi çıkışları &amp; beta sayfalarını yedekler.</string>
+    <string name="settings_cloud_sign_in">Google ile Giriş Yap</string>
+    <string name="settings_cloud_sync_now">Şimdi Senkronize Et</string>
+    <string name="settings_cloud_sign_out">Çıkış Yap</string>
+    <string name="settings_section_qa">Abonelik &amp; QA Önizlemesi</string>
+    <string name="settings_pro_preview_toggle">Pro Önizlemesini Test Et (Çevrimdışı QA)</string>
+    <string name="settings_privacy_policy">Gizlilik Politikası</string>
+    <string name="msg_export_success">Dışa aktarma kaydedildi: %1$s</string>
+    <string name="msg_import_success">%1$d kayıt içeri aktarıldı</string>
+    <string name="msg_cloud_unavailable">Bulut senkronizasyonu Google girişi ve ağ gerektirir</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">Yapay zeka rota analizi, şifreli bulut senkronizasyonu, sezonluk PDF dosyaları ve çıta derinliği matrisleriyle daha akıllıca antrenman yapın.</string>
+    <string name="paywall_feature_ai">Yapay Zeka Tutamak &amp; Kritik Nokta Sekans Koçu (Gemini Vision)</string>
+    <string name="paywall_feature_sync">Çoklu Cihaz Firebase Bulut Senkronizasyonu &amp; Yedekleme</string>
+    <string name="paywall_feature_pdf">Sezonluk Antrenman &amp; Çıkış Dosyası PDF Dışa Aktarımı</string>
+    <string name="paywall_feature_matrix" formatted="false">Çıta Derinliği &amp; Eklenen % VKA Yük İlerleme Matrisi</string>
+    <string name="paywall_plan_monthly">Aylık</string>
+    <string name="paywall_price_monthly">4,99 $ / ay</string>
+    <string name="paywall_plan_yearly">Yıllık · En İyi Değer</string>
+    <string name="paywall_price_yearly">34,99 $ / yıl</string>
+    <string name="paywall_plan_lifetime">Ömür Boyu Erişim</string>
+    <string name="paywall_price_lifetime">59,99 $ tek seferlik</string>
+    <string name="paywall_subscribe_cta">Seçilen Planla Devam Et</string>
+    <string name="paywall_restore_cta">Satın Alımları Geri Yükle</string>
+    <string name="paywall_active_status">CruxLedger Pro aktif</string>
+    <string name="paywall_billing_unavailable">Play Faturalandırma çevrimdışı kullanılamıyor — Pro özelliklerini test etmek için Stüdyo Ayarları\'ndaki QA Pro Önizlemesini kullanın.</string>
+</resources>

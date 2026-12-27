@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">Pyramide d\'escalade hors ligne, minuteur de hangboard &amp; toile de beta</string>
+    <string name="nav_pyramid">Pyramide</string>
+    <string name="nav_timer">Hangboard</string>
+    <string name="nav_beta">Toile Beta</string>
+    <string name="action_studio_settings">Paramètres du studio</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">GRATUIT</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">Hangboard</string>
+    <string name="shortcut_start_timer_long">Lancer le minuteur de hangboard</string>
+    <string name="shortcut_log_send_short">Enregistrer l\'enchaînement</string>
+    <string name="shortcut_log_send_long">Enregistrer un enchaînement d\'escalade</string>
+    <string name="widget_description">Score de densité de pyramide, cotation apex &amp; enchaînements totaux</string>
+    <string name="widget_density_label">Densité</string>
+    <string name="widget_sends_label">Ench.</string>
+    <string name="widget_apex_label">Apex</string>
+    <string name="widget_open_cta">Ouvrir le carnet</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">Pyramide de cotations</string>
+    <string name="pyramid_density_score">Densité de pyramide</string>
+    <string name="pyramid_apex_grade">Cotation apex</string>
+    <string name="pyramid_total_sends">Enchaînements totaux</string>
+    <string name="pyramid_base_ratio">Ratio de base</string>
+    <string name="pyramid_balance_healthy">Fondation équilibrée</string>
+    <string name="pyramid_balance_top_heavy">Développer le volume de base</string>
+    <string name="pyramid_scale_v">V-Scale</string>
+    <string name="pyramid_scale_font">Font</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">Bloc</string>
+    <string name="pyramid_discipline_sport">Voie</string>
+    <string name="pyramid_clear_filter">Afficher toutes les cotations</string>
+    <string name="pyramid_filter_active">Filtré : %1$s</string>
+    <string name="pyramid_log_send_cta">Enregistrer l\'enchaînement</string>
+    <string name="pyramid_recent_sends">Journal des enchaînements</string>
+    <string name="pyramid_empty_title">Aucun enchaînement enregistré</string>
+    <string name="pyramid_empty_body">Enregistrez votre premier bloc ou voie pour façonner votre pyramide de cotations et votre ratio base-apex.</string>
+    <string name="pyramid_season_compare_title">Comparaison de saison (Pro)</string>
+    <string name="pyramid_season_current">90 j. actuels : %1$d enchaînements</string>
+    <string name="pyramid_season_previous">90 j. précédents : %1$d enchaînements</string>
+    <string name="pyramid_season_locked">Débloquez le delta de pyramide multi-saison &amp; le dossier PDF en Pro</string>
+    <string name="pyramid_grade_equiv">Équiv : %1$s</string>
+    <string name="pyramid_delete_confirm_title">Supprimer l\'enchaînement ?</string>
+    <string name="pyramid_delete_confirm_body">Supprimer %1$s (%2$s) de votre carnet de pyramide local ?</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_close">Fermer</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">Enregistrer un nouvel enchaînement</string>
+    <string name="log_send_route_label">Nom de la voie ou du bloc</string>
+    <string name="log_send_route_hint">ex. Midnight Lightning</string>
+    <string name="log_send_crag_label">Site ou salle d\'escalade</string>
+    <string name="log_send_crag_hint">ex. Camp 4 / Salle Locale</string>
+    <string name="log_send_grade_label">Cotation</string>
+    <string name="log_send_style_label">Style d\'enchaînement</string>
+    <string name="log_send_attempts_label">Essais</string>
+    <string name="log_send_notes_label">Notes de beta</string>
+    <string name="style_onsight">À vue</string>
+    <string name="style_flash">Flash</string>
+    <string name="style_redpoint">Après-travail</string>
+    <string name="style_repeat">Répétition</string>
+    <string name="validation_route_required">Entrez un nom de voie ou de bloc</string>
+    <string name="msg_send_saved">Enchaînement enregistré dans la pyramide</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">Studio de hangboard</string>
+    <string name="timer_phase_idle">PRÊT</string>
+    <string name="timer_phase_prep">PRÉP</string>
+    <string name="timer_phase_hang">SUSPENSION</string>
+    <string name="timer_phase_rest">REPOS</string>
+    <string name="timer_phase_set_rest">REP. SÉRIE</string>
+    <string name="timer_phase_completed">TERMINÉ</string>
+    <string name="timer_rep_counter">Rép %1$d/%2$d · Série %3$d/%4$d</string>
+    <string name="timer_btn_start">Démarrer</string>
+    <string name="timer_btn_pause">Pause</string>
+    <string name="timer_btn_resume">Reprendre</string>
+    <string name="timer_btn_skip">Passer</string>
+    <string name="timer_btn_reset">Réinitialiser</string>
+    <string name="timer_protocols_heading">Protocoles</string>
+    <string name="timer_custom_protocol_cta">Nouveau personnalisé</string>
+    <string name="timer_protocol_summary">%1$ds suspension / %2$ds repos · %3$d rép × %4$d séries</string>
+    <string name="timer_edge_matrix_title" formatted="false">Matrice de profondeur de réglette &amp; charge % PC (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">Suivez les progressions sur réglettes de 20mm/15mm/10mm et les objectifs de % du poids de corps en Pro</string>
+    <string name="timer_edge_depth_mm">Réglette : %1$d mm</string>
+    <string name="timer_added_load_kg">Charge ajoutée : %1$.1f kg (%2$d%% PC)</string>
+    <string name="timer_custom_sheet_title">Créer un protocole personnalisé</string>
+    <string name="timer_custom_name">Nom du protocole</string>
+    <string name="timer_custom_hang_s">Suspension (sec)</string>
+    <string name="timer_custom_rest_s">Repos (sec)</string>
+    <string name="timer_custom_reps">Répétitions / Série</string>
+    <string name="timer_custom_sets">Séries</string>
+    <string name="timer_custom_set_rest_s">Repos de série (sec)</string>
+    <string name="timer_custom_edge_mm">Profondeur de réglette (mm)</string>
+    <string name="timer_notif_channel">Minuteur de hangboard</string>
+    <string name="timer_notif_channel_desc">Compte à rebours du répéteur de hangboard et contrôles sur l\'écran de verrouillage</string>
+    <string name="timer_notif_stop">Arrêter</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">Toile de photo beta</string>
+    <string name="beta_pick_photo">Choisir une photo de mur</string>
+    <string name="beta_sample_wall">Mur exemple</string>
+    <string name="beta_save_markup">Enregistrer la beta</string>
+    <string name="beta_undo_marker">Annuler</string>
+    <string name="beta_clear_markers">Effacer</string>
+    <string name="beta_reset_zoom">Réinitialiser la vue</string>
+    <string name="beta_role_hand">Main</string>
+    <string name="beta_role_foot">Pied</string>
+    <string name="beta_role_crux">Crux</string>
+    <string name="beta_role_finish">Fin</string>
+    <string name="beta_hint_tap">Touchez le mur pour placer des prises numérotées · Pincez pour zoomer</string>
+    <string name="beta_saved_count">%1$d prises marquées</string>
+    <string name="beta_saved_sheets_title">Feuilles de beta enregistrées</string>
+    <string name="beta_sheet_name_label">Titre du bloc</string>
+    <string name="beta_ai_coach_title">Coach IA de prises &amp; de séquence</string>
+    <string name="beta_ai_analyze_cta">Analyser la séquence</string>
+    <string name="beta_ai_analyzing">Analyse des prises &amp; de la ligne de beta…</string>
+    <string name="beta_ai_locked">Débloquez l\'analyse des prises par Gemini Vision &amp; le coaching de crux en Pro</string>
+    <string name="beta_ai_suggested_grade">Cotation suggérée : %1$s (%2$s)</string>
+    <string name="beta_ai_focus">Objectif d\'entraînement : %1$s</string>
+    <string name="beta_msg_saved">Balisage de beta enregistrés localement</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">Studio &amp; Sauvegarde</string>
+    <string name="settings_section_appearance">Apparence &amp; Échelles</string>
+    <string name="settings_dynamic_color">Couleur dynamique Material You</string>
+    <string name="settings_default_scale">Système de cotation par défaut</string>
+    <string name="settings_audio_cues">Signaux sonores du hangboard</string>
+    <string name="settings_keep_screen_on">Garder l\'écran allumé pendant le minuteur</string>
+    <string name="settings_body_weight">Poids de corps (kg)</string>
+    <string name="settings_section_export">Sauvegardes hors ligne &amp; dossier</string>
+    <string name="settings_export_csv">Exporter les enchaînements en CSV</string>
+    <string name="settings_export_json">Exporter la sauvegarde JSON</string>
+    <string name="settings_import_json">Importer une sauvegarde JSON</string>
+    <string name="settings_export_pdf">Exporter le dossier Pro en PDF</string>
+    <string name="settings_section_cloud">Synchronisation cloud (Pro optionnel)</string>
+    <string name="settings_cloud_signed_out">Mode hors ligne uniquement. La connexion Google optionnelle sauvegarde enchaînements &amp; feuilles de beta.</string>
+    <string name="settings_cloud_sign_in">Se connecter avec Google</string>
+    <string name="settings_cloud_sync_now">Synchroniser maintenant</string>
+    <string name="settings_cloud_sign_out">Se déconnecter</string>
+    <string name="settings_section_qa">Abonnement &amp; Aperçu QA</string>
+    <string name="settings_pro_preview_toggle">Tester l\'aperçu Pro (QA hors ligne)</string>
+    <string name="settings_privacy_policy">Politique de confidentialité</string>
+    <string name="msg_export_success">Exportation enregistrée : %1$s</string>
+    <string name="msg_import_success">%1$d enregistrements importés</string>
+    <string name="msg_cloud_unavailable">La synchronisation cloud nécessite une connexion Google et du réseau</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">Entraînez-vous plus intelligemment grâce à l\'analyse de voies par IA, la synchronisation cloud chiffrée, les dossiers PDF saisonniers et les matrices de profondeur de réglette.</string>
+    <string name="paywall_feature_ai">Coach IA de prises &amp; de séquence de crux (Gemini Vision)</string>
+    <string name="paywall_feature_sync">Synchronisation &amp; sauvegarde cloud Firebase multi-appareil</string>
+    <string name="paywall_feature_pdf">Exportation PDF d\'entraînement saisonnier &amp; dossier d\'enchaînements</string>
+    <string name="paywall_feature_matrix" formatted="false">Matrice de progression de poids additionné % PC &amp; profondeur de réglette</string>
+    <string name="paywall_plan_monthly">Mensuel</string>
+    <string name="paywall_price_monthly">4,99 $ / mois</string>
+    <string name="paywall_plan_yearly">Annuel · Meilleure offre</string>
+    <string name="paywall_price_yearly">34,99 $ / an</string>
+    <string name="paywall_plan_lifetime">Accès à vie</string>
+    <string name="paywall_price_lifetime">59,99 $ en une fois</string>
+    <string name="paywall_subscribe_cta">Continuer avec le plan sélectionné</string>
+    <string name="paywall_restore_cta">Restaurer les achats</string>
+    <string name="paywall_active_status">CruxLedger Pro est actif</string>
+    <string name="paywall_billing_unavailable">Facturation Google Play indisponible hors ligne — utilisez l\'aperçu Pro QA dans les paramètres du studio pour tester les fonctionnalités Pro.</string>
+</resources>

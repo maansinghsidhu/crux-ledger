@@ -1,0 +1,16 @@
+CruxLedger es un cuaderno de registro de pirámide de grados de escalada sin conexión, temporizador de repetidor de suspensiones y estudio de marcado de fotos beta, diseñado para bloqueros y escaladores deportivos.
+
+CARACTERÍSTICAS PRINCIPALES GRATUITAS (100% Offline, Sin inicio de sesión obligatorio, Cero anuncios)
+• Pirámide de grados interactiva: Registra encadenamientos en tablas unificadas de V-Scale (V0–V17), Font (4–9A) y YDS (5.6–5.15d) con puntuación de densidad de pirámide ponderada y seguimiento de equilibrio base-ápice.
+• Temporizador de suspensiones con audio en primer plano: Cuenta atrás circular adaptada a manos con tiza, con tonos acústicos sintetizados, controles en pantalla de bloqueo, bloqueo de pantalla activo, preajustes de 7-3s/10-5s/Max-Hang y creador personalizado.
+• Lienzo de foto beta: Selecciona fotos de pared con el selector de fotos sin permisos de Android, haz zoom con pellizco y coloca marcadores numerados de Mano, Pie, Crux y Fin con líneas de beta direccionales.
+• Accesos directos estáticos y widget de pantalla de inicio: Salta directamente al temporizador de suspensiones o registra un encadenamiento, y consulta la densidad de la pirámide desde tu pantalla de inicio.
+• Respaldos abiertos: Exporta registros CSV seguros para fórmulas y respaldos JSON en cualquier momento.
+
+CRUXLEDGER PRO (Actualización Opcional)
+• Entrenador IA de presas y secuencia (Gemini Vision): Analiza fotos de rutas y marcadores de presas para ofrecer desglose de agarre, sugerencias de grado y enfoque de suspensiones específico.
+• Sincronización en la nube multidispositivo: Inicio de sesión opcional con Google con respaldo cifrado en Cloud Firestore aislado por inquilino.
+• PDF de dossier de encadenamientos estacionales: Exporta informes limpios de entrenamiento y pirámide.
+• Matriz de carga y profundidad de regleta: Rastrea progresiones en regletas de 20mm/15mm/10mm.
+
+Privacidad por diseño: los registros de escalada, temporizadores y marcados beta funcionan 100% offline sin rastreadores.

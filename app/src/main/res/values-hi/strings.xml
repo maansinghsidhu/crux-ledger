@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">ऑफ़लाइन क्लाइंबिंग पिरामिड, हैंगबोर्ड टाइमर और बीटा कैनवास</string>
+    <string name="nav_pyramid">पिरामिड</string>
+    <string name="nav_timer">हैंगबोर्ड</string>
+    <string name="nav_beta">बीटा कैनवास</string>
+    <string name="action_studio_settings">स्टूडियो सेटिंग</string>
+    <string name="action_upgrade_pro">प्रो</string>
+    <string name="tier_badge_free">फ्री</string>
+    <string name="tier_badge_pro">प्रो</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">हैंगबोर्ड</string>
+    <string name="shortcut_start_timer_long">हैंगबोर्ड टाइमर शुरू करें</string>
+    <string name="shortcut_log_send_short">सेंड लॉग करें</string>
+    <string name="shortcut_log_send_long">क्लाइंबिंग सेंड लॉग करें</string>
+    <string name="widget_description">ग्रेड पिरामिड घनत्व स्कोर, एपेक्स ग्रेड और कुल सेंड</string>
+    <string name="widget_density_label">घनत्व</string>
+    <string name="widget_sends_label">सेंड्स</string>
+    <string name="widget_apex_label">एपेक्स</string>
+    <string name="widget_open_cta">लेजर खोलें</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">ग्रेड पिरामिड</string>
+    <string name="pyramid_density_score">पिरामिड घनत्व</string>
+    <string name="pyramid_apex_grade">एपेक्स ग्रेड</string>
+    <string name="pyramid_total_sends">कुल सेंड्स</string>
+    <string name="pyramid_base_ratio">बेस अनुपात</string>
+    <string name="pyramid_balance_healthy">संतुलित आधार</string>
+    <string name="pyramid_balance_top_heavy">बेस वॉल्यूम बढ़ाएं</string>
+    <string name="pyramid_scale_v">वी-स्केल</string>
+    <string name="pyramid_scale_font">फॉन्ट</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">बोल्डर</string>
+    <string name="pyramid_discipline_sport">स्पोर्ट</string>
+    <string name="pyramid_clear_filter">सभी ग्रेड दिखाएं</string>
+    <string name="pyramid_filter_active">फ़िल्टर किया गया: %1$s</string>
+    <string name="pyramid_log_send_cta">सेंड लॉग करें</string>
+    <string name="pyramid_recent_sends">सेंड्स लेजर</string>
+    <string name="pyramid_empty_title">अभी तक कोई सेंड लॉग नहीं किया गया</string>
+    <string name="pyramid_empty_body">अपने ग्रेड पिरामिड और बेस-से-एपेक्स अनुपात को आकार देने के लिए अपना पहला बोल्डर या स्पोर्ट सेंड रिकॉर्ड करें।</string>
+    <string name="pyramid_season_compare_title">सीज़न तुलना (प्रो)</string>
+    <string name="pyramid_season_current">वर्तमान 90 दिन: %1$d सेंड्स</string>
+    <string name="pyramid_season_previous">पिछला 90 दिन: %1$d सेंड्स</string>
+    <string name="pyramid_season_locked">प्रो में मल्टी-सीज़न पिरामिड डेल्टा और पीडीएफ डॉसियर अनलॉक करें</string>
+    <string name="pyramid_grade_equiv">समतुल्य: %1$s</string>
+    <string name="pyramid_delete_confirm_title">सेंड हटाएं?</string>
+    <string name="pyramid_delete_confirm_body">क्या आप अपने स्थानीय पिरामिड लेजर से %1$s (%2$s) हटाना चाहते हैं?</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_close">बंद करें</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">नया सेंड लॉग करें</string>
+    <string name="log_send_route_label">रूट या बोल्डर का नाम</string>
+    <string name="log_send_route_hint">उदा. मिडनाइट लाइटनिंग</string>
+    <string name="log_send_crag_label">क्रैग या जिम</string>
+    <string name="log_send_crag_hint">उदा. कैंप 4 / लोकल जिम</string>
+    <string name="log_send_grade_label">ग्रेड</string>
+    <string name="log_send_style_label">सेंड शैली</string>
+    <string name="log_send_attempts_label">कोशिशें</string>
+    <string name="log_send_notes_label">बीटा नोट्स</string>
+    <string name="style_onsight">ऑनसाइट</string>
+    <string name="style_flash">फ्लैश</string>
+    <string name="style_redpoint">रेडपॉइंट</string>
+    <string name="style_repeat">रिपीट</string>
+    <string name="validation_route_required">रूट या बोल्डर का नाम दर्ज करें</string>
+    <string name="msg_send_saved">सेंड पिरामिड में लॉग हो गया</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">हैंगबोर्ड स्टूडियो</string>
+    <string name="timer_phase_idle">तैयार</string>
+    <string name="timer_phase_prep">तैयारी</string>
+    <string name="timer_phase_hang">हैंग</string>
+    <string name="timer_phase_rest">आराम</string>
+    <string name="timer_phase_set_rest">सेट आराम</string>
+    <string name="timer_phase_completed">पूर्ण</string>
+    <string name="timer_rep_counter">रेप %1$d/%2$d · सेट %3$d/%4$d</string>
+    <string name="timer_btn_start">शुरू करें</string>
+    <string name="timer_btn_pause">रोकें</string>
+    <string name="timer_btn_resume">पुनः आरंभ</string>
+    <string name="timer_btn_skip">छोड़ें</string>
+    <string name="timer_btn_reset">रीसेट</string>
+    <string name="timer_protocols_heading">प्रोटोकॉल</string>
+    <string name="timer_custom_protocol_cta">नया कस्टम</string>
+    <string name="timer_protocol_summary">%1$ds हैंग / %2$ds आराम · %3$d रेप्स × %4$d सेट</string>
+    <string name="timer_edge_matrix_title" formatted="false">एज-गहराई और % BW लोड मैट्रिक्स (प्रो)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">प्रो में 20mm/15mm/10mm एज प्रगति और जोड़े गए % BW लक्ष्यों को ट्रैक करें</string>
+    <string name="timer_edge_depth_mm">एज: %1$d मिमी</string>
+    <string name="timer_added_load_kg">जोड़ा गया लोड: %1$.1f किग्रा (%2$d%% BW)</string>
+    <string name="timer_custom_sheet_title">कस्टम प्रोटोकॉल बनाएं</string>
+    <string name="timer_custom_name">प्रोटोकॉल का नाम</string>
+    <string name="timer_custom_hang_s">हैंग (सेकंड)</string>
+    <string name="timer_custom_rest_s">आराम (सेकंड)</string>
+    <string name="timer_custom_reps">रेप्स / सेट</string>
+    <string name="timer_custom_sets">सेट्स</string>
+    <string name="timer_custom_set_rest_s">सेट आराम (सेकंड)</string>
+    <string name="timer_custom_edge_mm">एज गहराई (मिमी)</string>
+    <string name="timer_notif_channel">हैंगबोर्ड टाइमर</string>
+    <string name="timer_notif_channel_desc">लाइव हैंगबोर्ड रिपीटर उलटी गिनती और लॉक-स्क्रीन नियंत्रण</string>
+    <string name="timer_notif_stop">रोकें</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">बीटा फोटो कैनवास</string>
+    <string name="beta_pick_photo">वॉल फोटो चुनें</string>
+    <string name="beta_sample_wall">नमूना दीवार</string>
+    <string name="beta_save_markup">बीटा सहेजें</string>
+    <string name="beta_undo_marker">पूर्ववत् करें</string>
+    <string name="beta_clear_markers">साफ करें</string>
+    <string name="beta_reset_zoom">दृश्य रीसेट करें</string>
+    <string name="beta_role_hand">हाथ</string>
+    <string name="beta_role_foot">पैर</string>
+    <string name="beta_role_crux">क्रक्स</string>
+    <string name="beta_role_finish">समाप्ति</string>
+    <string name="beta_hint_tap">क्रमांकित होल्ड रखने के लिए दीवार पर टैप करें · ज़ूम करने के लिए चुटकी बजाएं</string>
+    <string name="beta_saved_count">%1$d होल्ड्स चिह्नित</string>
+    <string name="beta_saved_sheets_title">सहेजी गई बीटा शीट</string>
+    <string name="beta_sheet_name_label">समस्या शीर्षक</string>
+    <string name="beta_ai_coach_title">AI होल्ड और सीक्वेंस कोच</string>
+    <string name="beta_ai_analyze_cta">सीक्वेंस का विश्लेषण करें</string>
+    <string name="beta_ai_analyzing">होल्ड और बीटा लाइन का विश्लेषण किया जा रहा है…</string>
+    <string name="beta_ai_locked">प्रो में Gemini Vision होल्ड ब्रेकडाउन और क्रक्स सीक्वेंस कोचिंग अनलॉक करें</string>
+    <string name="beta_ai_suggested_grade">सुझाया गया स्लॉट: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">प्रशिक्षण फोकस: %1$s</string>
+    <string name="beta_msg_saved">बीटा मार्कअप स्थानीय रूप से सहेजा गया</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">स्टूडियो और बैकअप</string>
+    <string name="settings_section_appearance">रूप और स्केल</string>
+    <string name="settings_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="settings_default_scale">डिफ़ॉल्ट ग्रेड सिस्टम</string>
+    <string name="settings_audio_cues">हैंगबोर्ड टोन संकेत</string>
+    <string name="settings_keep_screen_on">टाइमर पर स्क्रीन चालू रखें</string>
+    <string name="settings_body_weight">शारीरिक वजन (किग्रा)</string>
+    <string name="settings_section_export">ऑफ़लाइन बैकअप और डॉसियर</string>
+    <string name="settings_export_csv">सेंड्स CSV निर्यात करें</string>
+    <string name="settings_export_json">JSON बैकअप निर्यात करें</string>
+    <string name="settings_import_json">JSON बैकअप आयात करें</string>
+    <string name="settings_export_pdf">प्रो सेंड डॉसियर PDF निर्यात करें</string>
+    <string name="settings_section_cloud">क्लाउड सिंक (प्रो वैकल्पिक)</string>
+    <string name="settings_cloud_signed_out">केवल ऑफ़लाइन मोड। वैकल्पिक Google साइन-इन सेंड्स और बीटा शीट का बैकअप लेता है।</string>
+    <string name="settings_cloud_sign_in">Google से साइन इन करें</string>
+    <string name="settings_cloud_sync_now">अभी सिंक करें</string>
+    <string name="settings_cloud_sign_out">साइन आउट करें</string>
+    <string name="settings_section_qa">सदस्यता और QA पूर्वावलोकन</string>
+    <string name="settings_pro_preview_toggle">प्रो पूर्वावलोकन परीक्षण (ऑफ़लाइन QA)</string>
+    <string name="settings_privacy_policy">गोपनीयता नीति</string>
+    <string name="msg_export_success">निर्यात सहेजा गया: %1$s</string>
+    <string name="msg_import_success">%1$d रिकॉर्ड आयात किए गए</string>
+    <string name="msg_cloud_unavailable">क्लाउड सिंक के लिए Google साइन-इन और नेटवर्क आवश्यक है</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">AI रूट विश्लेषण, एन्क्रिप्टेड क्लाउड सिंक, मौसमी PDF डॉसियर और एज-डेप्थ मैट्रिक्स के साथ बेहतर प्रशिक्षण लें।</string>
+    <string name="paywall_feature_ai">AI होल्ड और क्रक्स सीक्वेंस कोच (Gemini Vision)</string>
+    <string name="paywall_feature_sync">मल्टी-डिफ़ाइस Firebase क्लाउड सिंक और बैकअप</string>
+    <string name="paywall_feature_pdf">मौसमी प्रशिक्षण और सेंड डॉसियर PDF निर्यात</string>
+    <string name="paywall_feature_matrix" formatted="false">एज-गहराई और % BW जोड़े गए वजन की प्रगति मैट्रिक्स</string>
+    <string name="paywall_plan_monthly">मासिक</string>
+    <string name="paywall_price_monthly">$4.99 / माह</string>
+    <string name="paywall_plan_yearly">वार्षिक · सबसे अच्छा मूल्य</string>
+    <string name="paywall_price_yearly">$34.99 / वर्ष</string>
+    <string name="paywall_plan_lifetime">आजीवन अनलॉक</string>
+    <string name="paywall_price_lifetime">$59.99 एक बार</string>
+    <string name="paywall_subscribe_cta">चयनित योजना के साथ जारी रखें</string>
+    <string name="paywall_restore_cta">खरीद पुनर्स्थापित करें</string>
+    <string name="paywall_active_status">CruxLedger Pro सक्रिय है</string>
+    <string name="paywall_billing_unavailable">प्ले बिलिंग ऑफ़लाइन उपलब्ध नहीं है — प्रो सुविधाओं का परीक्षण करने के लिए स्टूडियो सेटिंग्स में QA प्रो पूर्वावलोकन का उपयोग करें।</string>
+</resources>

@@ -1,0 +1,16 @@
+CruxLedger adalah buku catatan piramid grade pendakian offline-first, timer repeater hangboard, dan studio markup foto beta yang dibangun untuk boulderers dan pendaki sport.
+
+FITUR GRATIS UTAMA (100% Offline, Tanpa Login Wajib, Tanpa Iklan)
+• Piramid Grade Interaktif: Catat send di seluruh tabel V-Scale (V0–V17), Font (4–9A), dan YDS (5.6–5.15d) yang terpadu dengan skor Kepadatan Piramid berbobot dan pelacakan keseimbangan dasar-ke-apex.
+• Timer Audio Hangboard Foreground: Hitung mundur busur ramah tangan-kapur dengan isyarat nada sintetis, kontrol layar kunci, lock layar, preset 7-3s/10-5s/Max-Hang, dan pembuat repeater kustom.
+• Kanvas Foto Beta: Pilih foto dinding dengan Photo Picker Android yang bebas izin, pinch-zoom, dan letakkan penanda hold Tangan, Kaki, Crux, dan Selesai bernomor dengan spline beta berarah.
+• Pintasan Aplikasi Statis &amp; Widget Beranda: Langsung lompat ke Timer Hangboard atau Catat Send, dan lihat Kepadatan Piramid langsung dari layar beranda Anda.
+• Cadangan Terbuka: Ekspor log CSV yang aman untuk formula dan cadangan JSON kapan saja.
+
+CRUXLEDGER PRO (Peningkatan Opsional)
+• Pelatih Hold &amp; Urutan AI (Gemini Vision): Analisis foto jalur dan penanda hold untuk rincian grip, saran slot grade, dan fokus hangboard bertarget.
+• Sinkronisasi Cloud Multi-Perangkat: Login Google opsional dengan cadangan Cloud Firestore terisolasi penyewa.
+• PDF Dossier Send Musiman: Ekspor laporan pelatihan dan piramid yang bersih.
+• Matriks Beban Kedalaman Edge &amp; % BW: Lacak progres edge 20mm/15mm/10mm.
+
+Privasi-utama berdasarkan desain: log pendakian inti, timer, dan markup beta bekerja 100% offline dengan nol pelacak.

@@ -1,0 +1,5 @@
+Initial release of CruxLedger:
+- Interactive Grade Pyramid with V-Scale, Font, and YDS conversion
+- Foreground Hangboard Repeater Timer with lock-screen controls
+- Pan/Zoom Beta Photo Markup Canvas with numbered hold markers
+- Home Screen Glance Widget, App Shortcuts, CSV/JSON export & optional Pro tools

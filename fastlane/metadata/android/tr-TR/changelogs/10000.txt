@@ -1,0 +1,5 @@
+CruxLedger'ın ilk sürümü:
+- V-Ölçeği, Font ve YDS dönüşümlü İnteraktif Derece Piramidi
+- Kilit ekranı kontrollü Ön Plan Hangboard Tekrar Zamanlayıcısı
+- Numaralandırılmış tutamak işaretleriyle Kaydırma/Yakınlaştırma Beta Fotoğraf İşaretleme Tuvali
+- Ana Ekran Widget'ı, Uygulama Kısayolları, CSV/JSON dışa aktarma &amp; isteğe bağlı Pro araçları

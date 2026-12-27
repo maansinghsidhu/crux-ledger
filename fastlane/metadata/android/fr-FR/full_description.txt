@@ -1,0 +1,16 @@
+CruxLedger est un carnet de pyramide de cotations d'escalade hors ligne, un minuteur de répétition de hangboard et un studio de marquage de photos beta conçu pour les bloqueurs et grimpeurs sportifs.
+
+FONCTIONNALITÉS GRATUITES ESSENTIELLES (100 % hors ligne, sans connexion obligatoire, zéro publicité)
+• Pyramide de cotations interactive : Enregistrez vos enchaînements sur des tables unifiées de V-Scale (V0–V17), Font (4–9A) et YDS (5.6–5.15d) avec score de densité de pyramide pondéré et suivi de l'équilibre base-apex.
+• Minuteur de hangboard avec audio au premier plan : Compte à rebours circulaire adapté aux mains poudrées, avec signaux sonores synthétisés, contrôles sur l'écran de verrouillage, maintien de l'écran éveillé, préréglages 7-3s/10-5s/Max-Hang et créateur personnalisé.
+• Toile de photo beta : Sélectionnez des photos de mur avec le sélecteur de photos sans permission d'Android, zoomez par pincement et placez des marqueurs numérotés Main, Pied, Crux et Fin avec des lignes de beta directionnelles.
+• Raccourcis statiques & widget d'écran d'accueil : Accédez directement au minuteur de hangboard ou enregistrez un enchaînement, et consultez la densité de pyramide depuis votre écran d'accueil.
+• Sauvegardes ouvertes : Exportez des rapports CSV compatibles avec les tableurs et des sauvegardes JSON à tout moment.
+
+CRUXLEDGER PRO (Mise à niveau optionnelle)
+• Coach IA de prises & de séquence (Gemini Vision) : Analysez des photos de voies et des marqueurs de prises pour obtenir une décomposition des préhensions, des suggestions de cotations et un focus d'entraînement ciblé.
+• Synchronisation cloud multi-appareil : Connexion Google optionnelle avec sauvegarde chiffrée Cloud Firestore isolée par locataire.
+• PDF de dossier d'enchaînements saisonniers : Exportez des rapports propres d'entraînement et de pyramide.
+• Matrice de profondeur de réglette & charge % PC : Suivez vos progressions sur réglettes de 20mm/15mm/10mm.
+
+Privée par conception : les carnets d'escalade, minuteurs et balisages beta fonctionnent à 100 % hors ligne sans aucun traqueur.

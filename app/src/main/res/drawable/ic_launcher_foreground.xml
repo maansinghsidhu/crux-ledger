@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stepped climbing pyramid silhouette -->
+    <path
+        android:fillColor="#F4F1EA"
+        android:pathData="M24,76h60v8h-60z" />
+    <path
+        android:fillColor="#F4F1EA"
+        android:pathData="M31,63h46v8h-46z" />
+    <path
+        android:fillColor="#F4F1EA"
+        android:pathData="M38,50h32v8h-32z" />
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M46,37h16v8h-16z" />
+    <!-- Apex hold dot -->
+    <path
+        android:fillColor="#84CC16"
+        android:pathData="M54,26m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+</vector>

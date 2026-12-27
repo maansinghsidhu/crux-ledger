@@ -1,0 +1,5 @@
+Erste Veröffentlichung von CruxLedger:
+- Interaktive Gradpyramide (V-Scale, Font, YDS)
+- Hangboard-Repeater-Timer mit Sperrbildschirm-Steuerung
+- Zoombare Beta-Foto-Leinwand mit Griffmarkierungen
+- Glance-Widget, App-Shortcuts, CSV/JSON-Export & Pro-Werkzeuge

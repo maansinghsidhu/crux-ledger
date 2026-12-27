@@ -1,0 +1,5 @@
+Lancement initial de CruxLedger :
+- Pyramide de cotations interactive avec conversion V-Scale, Font et YDS
+- Minuteur de répétition de hangboard au premier plan avec contrôles sur l'écran de verrouillage
+- Toile de marquage de photos beta avec zoom et marqueurs de prises numérotés
+- Widget d'écran d'accueil, raccourcis, export CSV/JSON et outils Pro optionnels

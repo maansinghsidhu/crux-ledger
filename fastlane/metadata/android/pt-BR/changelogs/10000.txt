@@ -1,0 +1,5 @@
+Lançamento inicial do CruxLedger:
+- Pirâmide de graus interativa com conversão V-Scale, Font e YDS
+- Timer de repetições de hangboard em primeiro plano com controles na tela de bloqueio
+- Tela de marcação de fotos beta com zoom e marcadores de agarras numerados
+- Widget de tela inicial, atalhos, exportação CSV/JSON e ferramentas Pro opcionais
