@@ -289,17 +289,21 @@ private fun PyramidKpiStrip(report: PyramidReport, scale: GradeScale) {
         KpiCard(
             label = stringResource(R.string.pyramid_total_sends),
             value = report.totalSends.toString(),
-            modifier = Modifier
-                .weight(1f)
-                .testTag("kpi_total_sends"),
+            valueTag = "kpi_total_sends",
+            modifier = Modifier.weight(1f),
         )
     }
 }
 
 @Composable
-private fun KpiCard(label: String, value: String, modifier: Modifier = Modifier) {
+private fun KpiCard(
+    label: String,
+    value: String,
+    modifier: Modifier = Modifier,
+    valueTag: String? = null,
+) {
     Card(
-        modifier = modifier.semantics(mergeDescendants = true) {},
+        modifier = modifier,
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer),
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(alpha = 0.25f)),
     ) {
@@ -316,6 +320,7 @@ private fun KpiCard(label: String, value: String, modifier: Modifier = Modifier)
                 text = value,
                 style = TabularMetricStyle,
                 color = MaterialTheme.colorScheme.primary,
+                modifier = if (valueTag != null) Modifier.testTag(valueTag) else Modifier,
             )
         }
     }
