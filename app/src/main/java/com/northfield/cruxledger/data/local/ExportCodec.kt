@@ -155,8 +155,10 @@ object ExportCodec {
         val boulderApex = boulderReport.apexRank?.let { GradeSystemTables.formatGrade(it, scale) } ?: "—"
         val sportApex = sportReport.apexRank?.let { GradeSystemTables.formatGrade(it, scale) } ?: "—"
 
+        val boulderStats = "Boulder Sends: ${boulderReport.totalSends} | " +
+            "Apex: $boulderApex | Density: ${boulderReport.densityScore}/100"
         canvas.drawText(
-            "Boulder Sends: ${boulderReport.totalSends} | Apex: $boulderApex | Density: ${boulderReport.densityScore}/100",
+            boulderStats,
             40f,
             y,
             bodyPaint,

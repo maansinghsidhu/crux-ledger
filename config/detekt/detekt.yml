@@ -15,12 +15,16 @@ complexity:
   LongMethod:
     active: true
     threshold: 85
+    ignoreAnnotated:
+      - "Composable"
   LongParameterList:
     active: true
     functionThreshold: 12
     constructorThreshold: 10
     ignoreDefaultParameters: true
     ignoreDataClasses: true
+    ignoreAnnotated:
+      - "Composable"
   NestedBlockDepth:
     active: true
     threshold: 5

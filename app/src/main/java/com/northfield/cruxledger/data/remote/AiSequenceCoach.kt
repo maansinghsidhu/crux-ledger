@@ -84,7 +84,6 @@ class AiSequenceCoach(private val context: Context) {
         val crimps = markers.count { it.gripType == HoldGripType.CRIMP || it.role == HoldRole.CRUX }
         val slopers = markers.count { it.gripType == HoldGripType.SLOPER }
         val pinches = markers.count { it.gripType == HoldGripType.PINCH }
-        val jugs = markers.count { it.gripType == HoldGripType.JUG || it.role == HoldRole.FINISH }
 
         val crimpPct = if (markers.isEmpty()) 45 else ((crimps * 100) / total).coerceIn(10, 75)
         val sloperPct = if (markers.isEmpty()) 25 else ((slopers * 100) / total).coerceIn(5, 60)

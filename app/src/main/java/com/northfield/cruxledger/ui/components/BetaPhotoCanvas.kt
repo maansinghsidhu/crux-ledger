@@ -208,14 +208,8 @@ fun BetaPhotoCanvas(
             val radiusPx = 15.dp.toPx()
             sorted.forEach { marker ->
                 val center = mapPoint(marker.normalizedX, marker.normalizedY)
-                val fillColor = when (marker.role) {
-                    HoldRole.HAND -> HoldHandColor
-                    HoldRole.FOOT -> HoldFootColor
-                    HoldRole.CRUX -> HoldCruxColor
-                    HoldRole.FINISH -> HoldFinishColor
-                }
                 drawCircle(color = Color.White, radius = radiusPx + 2.dp.toPx(), center = center)
-                drawCircle(color = fillColor, radius = radiusPx, center = center)
+                drawCircle(color = marker.role.markerColor(), radius = radiusPx, center = center)
                 val label = textMeasurer.measure(
                     text = marker.sequenceOrder.toString(),
                     style = TextStyle(
@@ -235,4 +229,11 @@ fun BetaPhotoCanvas(
             }
         }
     }
+}
+
+private fun HoldRole.markerColor(): Color = when (this) {
+    HoldRole.HAND -> HoldHandColor
+    HoldRole.FOOT -> HoldFootColor
+    HoldRole.CRUX -> HoldCruxColor
+    HoldRole.FINISH -> HoldFinishColor
 }

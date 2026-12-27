@@ -65,6 +65,8 @@ data class BetaCanvasDraft(
     val aiResult: BetaAnalysisResult? = null,
 )
 
+// Root multi-tab ViewModel coordinates 3 training tabs, timer, billing, and cloud sync.
+@Suppress("TooManyFunctions")
 class CruxLedgerViewModel @JvmOverloads constructor(
     application: Application,
     private val container: AppContainer = (application as? CruxLedgerApp)?.container

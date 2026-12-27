@@ -1,5 +1,6 @@
 package com.northfield.cruxledger.data.remote
 
+import android.annotation.SuppressLint
 import android.app.Activity
 import android.content.Context
 import androidx.credentials.CredentialManager
@@ -11,7 +12,6 @@ import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.GoogleAuthProvider
 import com.google.firebase.firestore.FirebaseFirestore
 import com.northfield.cruxledger.BuildConfig
-import com.northfield.cruxledger.R
 import com.northfield.cruxledger.data.local.BetaMarkupEntity
 import com.northfield.cruxledger.data.local.ClimbTickEntity
 import com.northfield.cruxledger.data.local.CruxLedgerDatabase
@@ -49,6 +49,7 @@ class CloudSyncManager(
         )
     }
 
+    @SuppressLint("DiscouragedApi")
     suspend fun signInWithGoogle(activity: Activity): Boolean {
         val auth = configuredAuth() ?: run {
             mutableState.value = mutableState.value.copy(
@@ -57,8 +58,19 @@ class CloudSyncManager(
             )
             return false
         }
+        val webClientResId = context.resources.getIdentifier(
+            "default_web_client_id",
+            "string",
+            context.packageName,
+        )
+        val webClientId = if (webClientResId != 0) context.getString(webClientResId) else ""
+        if (webClientId.isBlank()) {
+            mutableState.value = mutableState.value.copy(
+                statusMessage = "Google sign-in requires Play Firebase configuration.",
+            )
+            return false
+        }
         return runCatching {
-            val webClientId = context.getString(R.string.default_web_client_id)
             val googleIdOption = GetGoogleIdOption.Builder()
                 .setFilterByAuthorizedAccounts(false)
                 .setServerClientId(webClientId)

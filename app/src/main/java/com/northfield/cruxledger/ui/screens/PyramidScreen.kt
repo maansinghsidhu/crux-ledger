@@ -114,7 +114,6 @@ fun PyramidScreen(
         item {
             PyramidCanvasCard(
                 report = report,
-                scale = scale,
                 selectedRankFilter = selectedRankFilter,
                 onToggleRankFilter = onToggleRankFilter,
                 onOpenLogSheet = onOpenLogSheet,
@@ -325,7 +324,6 @@ private fun KpiCard(label: String, value: String, modifier: Modifier = Modifier)
 @Composable
 private fun PyramidCanvasCard(
     report: PyramidReport,
-    scale: GradeScale,
     selectedRankFilter: Int?,
     onToggleRankFilter: (Int?) -> Unit,
     onOpenLogSheet: () -> Unit,
@@ -353,8 +351,9 @@ private fun PyramidCanvasCard(
                     } else {
                         stringResource(R.string.pyramid_balance_top_heavy)
                     }
+                    val baseLabel = stringResource(R.string.pyramid_base_ratio)
                     Text(
-                        text = "${stringResource(R.string.pyramid_base_ratio)}: ${report.baseToApexRatio} · $balanceText",
+                        text = "$baseLabel: ${report.baseToApexRatio} · $balanceText",
                         style = TabularSmallStyle,
                         color = MaterialTheme.colorScheme.secondary,
                     )
@@ -535,8 +534,9 @@ private fun TickLedgerRow(
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                 )
+                val equivLabel = stringResource(R.string.pyramid_grade_equiv, equivText)
                 Text(
-                    text = "${tick.cragOrGym} · $styleLabel · ${stringResource(R.string.pyramid_grade_equiv, equivText)}",
+                    text = "${tick.cragOrGym} · $styleLabel · $equivLabel",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     maxLines = 2,

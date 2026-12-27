@@ -103,17 +103,21 @@ class HangboardTimerService : Service() {
         tickerJob?.cancel()
         acquireWakeLock()
         tickerJob = serviceScope.launch {
-            while (true) {
+            var keepRunning = true
+            while (keepRunning) {
                 delay(1000L)
                 val current = TimerEngineRegistry.state.value
-                if (!current.isRunning) break
-                val next = HangboardStateMachine.tickSecond(current)
-                TimerEngineRegistry.updateState { next }
-                playTickAudio(current, next)
-                updateNotification(next)
-                if (next.phase == HangPhase.COMPLETED) {
-                    releaseWakeLock()
-                    break
+                if (!current.isRunning) {
+                    keepRunning = false
+                } else {
+                    val next = HangboardStateMachine.tickSecond(current)
+                    TimerEngineRegistry.updateState { next }
+                    playTickAudio(current, next)
+                    updateNotification(next)
+                    if (next.phase == HangPhase.COMPLETED) {
+                        releaseWakeLock()
+                        keepRunning = false
+                    }
                 }
             }
         }

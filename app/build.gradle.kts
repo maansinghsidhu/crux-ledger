@@ -13,11 +13,12 @@ if (file("google-services.json").exists()) {
 }
 
 val keystorePropsFile = rootProject.file("keystore.properties")
-val keystoreProps = Properties().apply {
-    if (keystorePropsFile.exists()) {
-        keystorePropsFile.inputStream().use { load(it) }
+val keystoreProps =
+    Properties().apply {
+        if (keystorePropsFile.exists()) {
+            keystorePropsFile.inputStream().use { load(it) }
+        }
     }
-}
 
 android {
     namespace = "com.northfield.cruxledger"
@@ -46,11 +47,12 @@ android {
         create("release") {
             val envKeystorePath = System.getenv("PLAY_KEYSTORE_PATH")
             val propStoreFile = keystoreProps.getProperty("storeFile")
-            val resolvedStoreFile = when {
-                !envKeystorePath.isNullOrBlank() -> file(envKeystorePath)
-                !propStoreFile.isNullOrBlank() -> rootProject.file(propStoreFile)
-                else -> null
-            }
+            val resolvedStoreFile =
+                when {
+                    !envKeystorePath.isNullOrBlank() -> file(envKeystorePath)
+                    !propStoreFile.isNullOrBlank() -> rootProject.file(propStoreFile)
+                    else -> null
+                }
             if (resolvedStoreFile != null && resolvedStoreFile.exists()) {
                 storeFile = resolvedStoreFile
                 storePassword = System.getenv("PLAY_KEYSTORE_PASSWORD")
