@@ -5,18 +5,20 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertTextContains
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.unit.Density
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import com.northfield.cruxledger.data.local.SettingsStore
-import com.northfield.cruxledger.timer.TimerEngineRegistry
 import com.northfield.cruxledger.domain.model.HangboardPresets
+import com.northfield.cruxledger.timer.TimerEngineRegistry
 import com.northfield.cruxledger.ui.CruxLedgerRoot
 import com.northfield.cruxledger.ui.CruxLedgerViewModel
 import kotlinx.coroutines.runBlocking
@@ -24,8 +26,10 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
+@Config(qualifiers = "w412dp-h915dp-xxhdpi")
 class CruxLedgerUiTest {
 
     @get:Rule
@@ -48,6 +52,7 @@ class CruxLedgerUiTest {
             }.getOrDefault(false)
         }
 
+        composeRule.onNodeWithTag("pyramid_screen").performScrollToNode(hasTestTag("btn_open_log_send"))
         composeRule.onNodeWithTag("btn_open_log_send").performClick()
         composeRule.onNodeWithTag("log_send_sheet").assertIsDisplayed()
 
@@ -65,6 +70,7 @@ class CruxLedgerUiTest {
                 true
             }.getOrDefault(false)
         }
+        composeRule.onNodeWithTag("pyramid_screen").performScrollToNode(hasTestTag("kpi_total_sends"))
         composeRule.onNodeWithTag("kpi_total_sends").assertTextContains("1")
     }
 
@@ -74,6 +80,7 @@ class CruxLedgerUiTest {
         composeRule.onNodeWithTag("hangboard_screen").assertIsDisplayed()
         composeRule.onNodeWithTag("timer_phase_label").assertTextContains("READY")
 
+        composeRule.onNodeWithTag("hangboard_screen").performScrollToNode(hasTestTag("btn_timer_start"))
         composeRule.onNodeWithTag("btn_timer_start").performClick()
         composeRule.onNodeWithTag("timer_phase_label").assertTextContains("PREP")
 
@@ -100,7 +107,8 @@ class CruxLedgerUiTest {
         composeRule.onNodeWithTag("nav_beta").performClick()
         composeRule.onNodeWithTag("beta_canvas_screen").assertIsDisplayed()
 
-        composeRule.onNodeWithTag("btn_analyze_beta").performScrollTo().performClick()
+        composeRule.onNodeWithTag("beta_canvas_screen").performScrollToNode(hasTestTag("btn_analyze_beta"))
+        composeRule.onNodeWithTag("btn_analyze_beta").performClick()
         composeRule.waitUntil(timeoutMillis = 5000L) {
             runCatching {
                 composeRule.onNodeWithTag("ai_analysis_result").assertIsDisplayed()
