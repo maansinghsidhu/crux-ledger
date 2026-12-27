@@ -4,6 +4,7 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextContains
 import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
@@ -94,11 +95,19 @@ class CruxLedgerUiTest {
     @Test
     fun proPreviewUnlocksAiSequenceCoachOnBetaCanvas() {
         composeRule.onNodeWithTag("btn_open_settings").performClick()
+        composeRule.waitForIdle()
         composeRule.onNodeWithTag("studio_settings_sheet").assertIsDisplayed()
         composeRule.onNodeWithTag("switch_pro_preview").performScrollTo().performClick()
-        composeRule.onNodeWithTag("btn_close_settings").performScrollTo().performClick()
-
         composeRule.waitUntil(timeoutMillis = 5000L) {
+            runCatching {
+                composeRule.onNodeWithTag("switch_pro_preview").assertIsOn()
+                true
+            }.getOrDefault(false)
+        }
+        composeRule.onNodeWithTag("btn_close_settings").performScrollTo().performClick()
+        composeRule.waitForIdle()
+
+        composeRule.waitUntil(timeoutMillis = 10_000L) {
             runCatching {
                 composeRule.onNodeWithTag("badge_tier").assertTextContains("PRO")
                 true

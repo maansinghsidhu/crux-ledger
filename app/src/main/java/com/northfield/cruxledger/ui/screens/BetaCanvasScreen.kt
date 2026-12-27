@@ -19,12 +19,12 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Undo
 import androidx.compose.material.icons.outlined.AutoAwesome
 import androidx.compose.material.icons.outlined.Clear
 import androidx.compose.material.icons.outlined.Lock
 import androidx.compose.material.icons.outlined.PhotoLibrary
 import androidx.compose.material.icons.outlined.Save
-import androidx.compose.material.icons.outlined.Undo
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -213,7 +213,7 @@ fun BetaCanvasScreen(
                         .heightIn(min = 48.dp)
                         .testTag("btn_undo_marker"),
                 ) {
-                    Icon(Icons.Outlined.Undo, contentDescription = null)
+                    Icon(Icons.AutoMirrored.Outlined.Undo, contentDescription = null)
                     Spacer(Modifier.width(4.dp))
                     Text(stringResource(R.string.beta_undo_marker))
                 }
