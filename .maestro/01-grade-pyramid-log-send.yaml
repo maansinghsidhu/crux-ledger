@@ -1,0 +1,44 @@
+appId: com.northfield.cruxledger
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- assertVisible:
+    id: "pyramid_screen"
+- assertVisible:
+    id: "badge_tier"
+    text: "FREE"
+- scrollUntilVisible:
+    element:
+      id: "btn_open_log_send"
+    direction: DOWN
+- tapOn:
+    id: "btn_open_log_send"
+- assertVisible:
+    id: "log_send_sheet"
+- tapOn:
+    id: "input_route_name"
+- inputText: "Midnight Lightning"
+- hideKeyboard
+- tapOn:
+    id: "input_crag_name"
+- inputText: "Camp 4"
+- hideKeyboard
+- scrollUntilVisible:
+    element:
+      id: "btn_save_send"
+    direction: DOWN
+- tapOn:
+    id: "btn_save_send"
+- scrollUntilVisible:
+    element: "Midnight Lightning"
+    direction: DOWN
+- assertVisible: "Midnight Lightning"
+- scrollUntilVisible:
+    element:
+      id: "pyramid_canvas"
+    direction: UP
+- assertVisible:
+    id: "pyramid_canvas"
+- takeScreenshot: "01-grade-pyramid-log-send"

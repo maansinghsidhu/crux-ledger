@@ -36,8 +36,8 @@ val OnLichenContainerDark = Color(0xFFDFF5BD)
 val EditorialErrorDark = Color(0xFFF2B8B5)
 val BasaltOutline = Color(0xFF6E675C)
 
-// Semantic Hold Role Colors
+// Semantic Hold Role Colors (all >= 5.0:1 contrast with white sequence text)
 val HoldHandColor = Color(0xFF3F6212)
 val HoldFootColor = Color(0xFF1D4ED8)
-val HoldCruxColor = Color(0xFFD97706)
-val HoldFinishColor = Color(0xFF9A4D00)
+val HoldCruxColor = Color(0xFFB45309)
+val HoldFinishColor = Color(0xFF7C2D12)

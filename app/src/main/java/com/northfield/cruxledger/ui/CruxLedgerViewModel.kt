@@ -29,6 +29,7 @@ import com.northfield.cruxledger.domain.model.HangboardPresets
 import com.northfield.cruxledger.domain.model.HangboardStateMachine
 import com.northfield.cruxledger.domain.model.HoldGripType
 import com.northfield.cruxledger.domain.model.HoldRole
+import com.northfield.cruxledger.domain.model.PurchaseResultState
 import com.northfield.cruxledger.domain.model.PyramidCalculator
 import com.northfield.cruxledger.domain.model.PyramidReport
 import com.northfield.cruxledger.domain.model.SeasonComparison
@@ -88,6 +89,8 @@ class CruxLedgerViewModel @JvmOverloads constructor(
 
     val activeTier: StateFlow<AppTier> = entitlementRepository.activeTier
     val billingOffers: StateFlow<List<BillingOffer>> = billingManager.offers
+    val purchaseState: StateFlow<PurchaseResultState> = billingManager.purchaseState
+    val billingReady: StateFlow<Boolean> = billingManager.billingReady
     val cloudSyncState: StateFlow<CloudSyncState> = cloudSyncManager.state
     val timerState: StateFlow<HangTimerState> = TimerEngineRegistry.state
 
@@ -269,7 +272,7 @@ class CruxLedgerViewModel @JvmOverloads constructor(
 
     fun skipTimerPhase() {
         TimerEngineRegistry.updateState { HangboardStateMachine.skipPhase(it) }
-        HangboardTimerService.sendAction(getApplication(), HangboardTimerService.ACTION_SKIP)
+        HangboardTimerService.sendAction(getApplication(), HangboardTimerService.ACTION_SYNC_NOTIFICATION)
     }
 
     fun resetTimer() {
@@ -434,6 +437,10 @@ class CruxLedgerViewModel @JvmOverloads constructor(
 
     fun restorePurchases() {
         billingManager.refreshPurchases()
+    }
+
+    fun clearPurchaseMessage() {
+        billingManager.clearPurchaseMessage()
     }
 
     fun refreshEntitlementsOnResume() {

@@ -18,6 +18,7 @@ import com.northfield.cruxledger.domain.model.HoldGripType
 import com.northfield.cruxledger.domain.model.HoldRole
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.serialization.json.Json
 
 class AiSequenceCoach(private val context: Context) {
@@ -59,14 +60,16 @@ class AiSequenceCoach(private val context: Context) {
                 }
             """.trimIndent()
 
-            val response = model.generateContent(
-                content {
-                    if (bitmap != null) {
-                        image(bitmap)
-                    }
-                    text(prompt)
-                },
-            )
+            val response = withTimeoutOrNull(8_000L) {
+                model.generateContent(
+                    content {
+                        if (bitmap != null) {
+                            image(bitmap)
+                        }
+                        text(prompt)
+                    },
+                )
+            } ?: return@runCatching deterministicFallback(problemTitle, markers, apexRank)
             val raw = response.text.orEmpty()
             val cleaned = extractJsonObject(raw)
             json.decodeFromString<BetaAnalysisResult>(cleaned).copy(isOfflinePreview = false)

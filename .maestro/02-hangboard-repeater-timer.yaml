@@ -1,0 +1,29 @@
+appId: com.northfield.cruxledger
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- tapOn:
+    id: "nav_timer"
+- assertVisible:
+    id: "hangboard_screen"
+- assertVisible:
+    id: "timer_phase_label"
+    text: "READY"
+- tapOn:
+    id: "btn_timer_start"
+- assertVisible:
+    id: "timer_phase_label"
+    text: "PREP"
+- tapOn:
+    id: "btn_timer_skip"
+- assertVisible:
+    id: "timer_phase_label"
+    text: "HANG"
+- takeScreenshot: "02-hangboard-repeater-timer"
+- tapOn:
+    id: "btn_timer_reset"
+- assertVisible:
+    id: "timer_phase_label"
+    text: "READY"

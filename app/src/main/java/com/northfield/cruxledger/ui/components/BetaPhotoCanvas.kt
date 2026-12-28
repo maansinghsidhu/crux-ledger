@@ -93,7 +93,7 @@ fun BetaPhotoCanvas(
     Box(
         modifier = modifier
             .fillMaxWidth()
-            .height(310.dp)
+            .height(250.dp)
             .clip(RoundedCornerShape(16.dp))
             .background(surfaceBg)
             .border(1.dp, outlineColor.copy(alpha = 0.45f), RoundedCornerShape(16.dp))

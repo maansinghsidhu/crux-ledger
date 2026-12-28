@@ -67,7 +67,7 @@ fun StudioSettingsSheet(
 ) {
     val context = LocalContext.current
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var weightInput by remember(settings.bodyWeightKg) {
+    var weightInput by remember {
         mutableStateOf(settings.bodyWeightKg.toInt().toString())
     }
 
@@ -120,7 +120,10 @@ fun StudioSettingsSheet(
                 onValueChange = { raw ->
                     val clean = raw.filter { it.isDigit() }.take(3)
                     weightInput = clean
-                    clean.toFloatOrNull()?.let(onBodyWeightChange)
+                    val parsed = clean.toFloatOrNull()
+                    if (parsed != null && parsed >= 35f) {
+                        onBodyWeightChange(parsed)
+                    }
                 },
                 label = { Text(stringResource(R.string.settings_body_weight)) },
                 singleLine = true,

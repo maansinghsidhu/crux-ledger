@@ -8,6 +8,8 @@ import kotlin.math.sin
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 class ToneCuePlayer {
@@ -17,6 +19,10 @@ class ToneCuePlayer {
     fun playCountdownBeep() = playTone(freqHz = 660.0, durationMs = 90)
     fun playRestChime() = playTone(freqHz = 523.25, durationMs = 200)
     fun playSessionComplete() = playTone(freqHz = 1046.5, durationMs = 320)
+
+    fun release() {
+        scope.cancel()
+    }
 
     private fun playTone(freqHz: Double, durationMs: Int) {
         scope.launch {
@@ -52,7 +58,7 @@ class ToneCuePlayer {
                     .build()
                 track.write(samples, 0, samples.size)
                 track.play()
-                Thread.sleep(durationMs.toLong() + 40L)
+                delay(durationMs.toLong() + 40L)
                 track.release()
             }
         }

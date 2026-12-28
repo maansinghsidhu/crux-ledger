@@ -1,5 +1,6 @@
 package com.northfield.cruxledger
 
+import android.Manifest
 import androidx.activity.compose.setContent
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
@@ -29,6 +30,7 @@ import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.robolectric.Shadows
 import org.robolectric.annotation.Config
 
 @RunWith(AndroidJUnit4::class)
@@ -41,6 +43,7 @@ class CruxLedgerUiTest {
     @Before
     fun resetState() = runBlocking {
         val app = ApplicationProvider.getApplicationContext<android.app.Application>()
+        Shadows.shadowOf(app).grantPermissions(Manifest.permission.POST_NOTIFICATIONS)
         SettingsStore(app).setProPreviewOverride(false)
         TimerEngineRegistry.selectProtocol(HangboardPresets.defaultProtocols.first())
     }

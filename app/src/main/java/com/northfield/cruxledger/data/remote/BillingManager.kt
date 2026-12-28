@@ -213,7 +213,13 @@ class BillingManager(context: Context) : PurchasesUpdatedListener {
             val params = AcknowledgePurchaseParams.newBuilder()
                 .setPurchaseToken(purchase.purchaseToken)
                 .build()
-            billingClient.acknowledgePurchase(params) { /* Acknowledged asynchronously */ }
+            billingClient.acknowledgePurchase(params) { ackResult ->
+                if (ackResult.responseCode != BillingClient.BillingResponseCode.OK) {
+                    mutablePurchaseState.value = PurchaseResultState.Error(
+                        ackResult.debugMessage.ifBlank { "Purchase acknowledgement failed; retrying." },
+                    )
+                }
+            }
         }
     }
 
