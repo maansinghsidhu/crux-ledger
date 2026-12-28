@@ -1,8 +1,10 @@
 # CruxLedger R8 Full-Mode Keep Rules
 
 # Kotlinx Serialization
--keepattributes *Annotation*, InnerClasses
+-keepattributes *Annotation*, InnerClasses, EnclosingMethod
 -dontnote kotlinx.serialization.AnnotationsKt
+-keep @kotlinx.serialization.Serializable class com.northfield.cruxledger.** { *; }
+-keepclassmembers enum com.northfield.cruxledger.** { *; }
 -keepclassmembers class kotlinx.serialization.json.** {
     *** Companion;
 }

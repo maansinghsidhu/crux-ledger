@@ -45,6 +45,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -139,6 +140,9 @@ fun PyramidScreen(
                 Text(
                     text = stringResource(R.string.pyramid_recent_sends),
                     style = MaterialTheme.typography.headlineSmall,
+                    modifier = Modifier
+                        .weight(1f)
+                        .padding(end = 8.dp),
                 )
                 Button(
                     onClick = onOpenLogSheet,
@@ -322,6 +326,8 @@ private fun KpiCard(
                 text = value,
                 style = TabularMetricStyle,
                 color = MaterialTheme.colorScheme.primary,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
                 modifier = if (valueTag != null) Modifier.testTag(valueTag) else Modifier,
             )
         }
@@ -429,16 +435,18 @@ private fun SeasonDeltaCard(
             if (activeTier == AppTier.PRO) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
                     Text(
                         text = stringResource(R.string.pyramid_season_current, comparison.currentWindowCount),
                         style = TabularSmallStyle,
+                        modifier = Modifier.weight(1f),
                     )
                     Text(
                         text = stringResource(R.string.pyramid_season_previous, comparison.previousWindowCount),
                         style = TabularSmallStyle,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f),
                     )
                 }
             } else {
@@ -580,14 +588,14 @@ fun LogSendSheet(
     ) -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var routeName by remember { mutableStateOf("") }
-    var cragOrGym by remember { mutableStateOf("") }
-    var chosenDiscipline by remember { mutableStateOf(discipline) }
-    var selectedRank by remember { mutableIntStateOf(4) }
-    var chosenStyle by remember { mutableStateOf(SendStyle.REDPOINT) }
-    var attemptsText by remember { mutableStateOf("2") }
-    var notes by remember { mutableStateOf("") }
-    var showValidationError by remember { mutableStateOf(false) }
+    var routeName by rememberSaveable { mutableStateOf("") }
+    var cragOrGym by rememberSaveable { mutableStateOf("") }
+    var chosenDiscipline by rememberSaveable { mutableStateOf(discipline) }
+    var selectedRank by rememberSaveable { mutableIntStateOf(4) }
+    var chosenStyle by rememberSaveable { mutableStateOf(SendStyle.REDPOINT) }
+    var attemptsText by rememberSaveable { mutableStateOf("2") }
+    var notes by rememberSaveable { mutableStateOf("") }
+    var showValidationError by rememberSaveable { mutableStateOf(false) }
 
     val availableGrades = remember(chosenDiscipline) {
         GradeSystemTables.gradesFor(chosenDiscipline)

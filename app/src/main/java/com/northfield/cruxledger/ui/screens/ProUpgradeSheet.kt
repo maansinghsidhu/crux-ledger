@@ -41,6 +41,7 @@ import com.northfield.cruxledger.R
 import com.northfield.cruxledger.domain.model.AppTier
 import com.northfield.cruxledger.domain.model.BillingOffer
 import com.northfield.cruxledger.domain.model.BillingProduct
+import com.northfield.cruxledger.domain.model.PurchaseResultState
 import com.northfield.cruxledger.ui.theme.TabularSmallStyle
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -48,6 +49,8 @@ import com.northfield.cruxledger.ui.theme.TabularSmallStyle
 fun ProUpgradeSheet(
     activeTier: AppTier,
     offers: List<BillingOffer>,
+    billingReady: Boolean,
+    purchaseState: PurchaseResultState,
     onSelectPurchase: (BillingProduct) -> Unit,
     onRestorePurchases: () -> Unit,
     onDismiss: () -> Unit,
@@ -117,7 +120,7 @@ fun ProUpgradeSheet(
                         onClick = { selectedProduct = offer.product },
                         colors = CardDefaults.cardColors(
                             containerColor = if (isSelected) {
-                                MaterialTheme.colorScheme.primaryContainer.copy(alpha = 0.28f)
+                                MaterialTheme.colorScheme.surfaceVariant
                             } else {
                                 MaterialTheme.colorScheme.surfaceContainer
                             },
@@ -141,7 +144,13 @@ fun ProUpgradeSheet(
                             horizontalArrangement = Arrangement.SpaceBetween,
                             verticalAlignment = Alignment.CenterVertically,
                         ) {
-                            Text(planTitle, style = MaterialTheme.typography.titleMedium)
+                            Text(
+                                text = planTitle,
+                                style = MaterialTheme.typography.titleMedium,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .padding(end = 8.dp),
+                            )
                             Text(
                                 text = offer.formattedPrice,
                                 style = TabularSmallStyle,
@@ -149,6 +158,19 @@ fun ProUpgradeSheet(
                             )
                         }
                     }
+                }
+
+                if (!billingReady || purchaseState is PurchaseResultState.Error) {
+                    val statusMsg = if (purchaseState is PurchaseResultState.Error) {
+                        purchaseState.message
+                    } else {
+                        stringResource(R.string.paywall_billing_unavailable)
+                    }
+                    Text(
+                        text = statusMsg,
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
                 }
 
                 Button(

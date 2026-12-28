@@ -22,7 +22,9 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        handleShortcutIntent(intent)
+        if (savedInstanceState == null) {
+            handleShortcutIntent(intent)
+        }
 
         setContent {
             CruxLedgerRoot(

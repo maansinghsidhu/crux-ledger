@@ -1,0 +1,40 @@
+appId: com.northfield.cruxledger
+---
+- launchApp:
+    clearState: true
+    permissions:
+      all: allow
+- tapOn:
+    id: "btn_open_settings"
+- assertVisible:
+    id: "studio_settings_sheet"
+- scrollUntilVisible:
+    element:
+      id: "switch_pro_preview"
+    direction: DOWN
+- tapOn:
+    id: "switch_pro_preview"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_settings"
+    direction: DOWN
+- tapOn:
+    id: "btn_close_settings"
+- assertVisible:
+    id: "badge_tier"
+    text: "PRO"
+- tapOn:
+    id: "nav_beta"
+- assertVisible:
+    id: "beta_canvas_screen"
+- tapOn:
+    id: "beta_photo_canvas"
+- scrollUntilVisible:
+    element:
+      id: "btn_analyze_beta"
+    direction: DOWN
+- tapOn:
+    id: "btn_analyze_beta"
+- assertVisible:
+    id: "ai_analysis_result"
+- takeScreenshot: "03-beta-photo-markup-pro"

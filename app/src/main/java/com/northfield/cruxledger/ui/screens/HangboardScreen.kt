@@ -1,5 +1,10 @@
 package com.northfield.cruxledger.ui.screens
 
+import android.Manifest
+import android.content.pm.PackageManager
+import android.os.Build
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -14,6 +19,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Add
 import androidx.compose.material.icons.outlined.Lock
@@ -39,10 +46,13 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.core.content.ContextCompat
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
@@ -71,7 +81,23 @@ fun HangboardScreen(
     onOpenPaywall: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
-    var showCustomSheet by remember { mutableStateOf(false) }
+    var showCustomSheet by rememberSaveable { mutableStateOf(false) }
+    val context = LocalContext.current
+    val notifPermissionLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.RequestPermission(),
+    ) {
+        onStartOrResume()
+    }
+    val triggerStartWithNotifCheck: () -> Unit = {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) !=
+            PackageManager.PERMISSION_GRANTED
+        ) {
+            notifPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            onStartOrResume()
+        }
+    }
 
     val phaseText = when (timerState.phase) {
         HangPhase.IDLE -> stringResource(R.string.timer_phase_idle)
@@ -123,49 +149,49 @@ fun HangboardScreen(
                         modifier = Modifier.testTag("timer_rep_set_text"),
                     )
 
+                    if (timerState.isRunning) {
+                        Button(
+                            onClick = onPause,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 54.dp)
+                                .testTag("btn_timer_pause"),
+                        ) {
+                            Icon(Icons.Outlined.Pause, contentDescription = null)
+                            Spacer(Modifier.width(6.dp))
+                            Text(stringResource(R.string.timer_btn_pause))
+                        }
+                    } else {
+                        Button(
+                            onClick = triggerStartWithNotifCheck,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 54.dp)
+                                .testTag("btn_timer_start"),
+                        ) {
+                            Icon(Icons.Outlined.PlayArrow, contentDescription = null)
+                            Spacer(Modifier.width(6.dp))
+                            Text(
+                                if (timerState.phase == HangPhase.IDLE ||
+                                    timerState.phase == HangPhase.COMPLETED
+                                ) {
+                                    stringResource(R.string.timer_btn_start)
+                                } else {
+                                    stringResource(R.string.timer_btn_resume)
+                                },
+                            )
+                        }
+                    }
+
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(10.dp),
                     ) {
-                        if (timerState.isRunning) {
-                            Button(
-                                onClick = onPause,
-                                modifier = Modifier
-                                    .weight(1.4f)
-                                    .heightIn(min = 54.dp)
-                                    .testTag("btn_timer_pause"),
-                            ) {
-                                Icon(Icons.Outlined.Pause, contentDescription = null)
-                                Spacer(Modifier.width(6.dp))
-                                Text(stringResource(R.string.timer_btn_pause))
-                            }
-                        } else {
-                            Button(
-                                onClick = onStartOrResume,
-                                modifier = Modifier
-                                    .weight(1.4f)
-                                    .heightIn(min = 54.dp)
-                                    .testTag("btn_timer_start"),
-                            ) {
-                                Icon(Icons.Outlined.PlayArrow, contentDescription = null)
-                                Spacer(Modifier.width(6.dp))
-                                Text(
-                                    if (timerState.phase == HangPhase.IDLE ||
-                                        timerState.phase == HangPhase.COMPLETED
-                                    ) {
-                                        stringResource(R.string.timer_btn_start)
-                                    } else {
-                                        stringResource(R.string.timer_btn_resume)
-                                    },
-                                )
-                            }
-                        }
-
                         OutlinedButton(
                             onClick = onSkip,
                             modifier = Modifier
                                 .weight(1f)
-                                .heightIn(min = 54.dp)
+                                .heightIn(min = 52.dp)
                                 .testTag("btn_timer_skip"),
                         ) {
                             Icon(Icons.Outlined.SkipNext, contentDescription = null)
@@ -177,7 +203,7 @@ fun HangboardScreen(
                             onClick = onReset,
                             modifier = Modifier
                                 .weight(1f)
-                                .heightIn(min = 54.dp)
+                                .heightIn(min = 52.dp)
                                 .testTag("btn_timer_reset"),
                         ) {
                             Icon(Icons.Outlined.Refresh, contentDescription = null)
@@ -367,18 +393,19 @@ private fun CustomProtocolSheet(
     onSave: (String, Int, Int, Int, Int, Int, Int) -> Unit,
 ) {
     val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var name by remember { mutableStateOf("6-4s Endurance") }
-    var hang by remember { mutableStateOf("6") }
-    var rest by remember { mutableStateOf("4") }
-    var reps by remember { mutableStateOf("6") }
-    var sets by remember { mutableStateOf("4") }
-    var setRest by remember { mutableStateOf("120") }
-    var edgeMm by remember { mutableStateOf("20") }
+    var name by rememberSaveable { mutableStateOf("6-4s Endurance") }
+    var hang by rememberSaveable { mutableStateOf("6") }
+    var rest by rememberSaveable { mutableStateOf("4") }
+    var reps by rememberSaveable { mutableStateOf("6") }
+    var sets by rememberSaveable { mutableStateOf("4") }
+    var setRest by rememberSaveable { mutableStateOf("120") }
+    var edgeMm by rememberSaveable { mutableStateOf("20") }
 
     ModalBottomSheet(onDismissRequest = onDismiss, sheetState = sheetState) {
         Column(
             modifier = Modifier
                 .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
                 .padding(horizontal = 18.dp, vertical = 10.dp)
                 .semantics { testTagsAsResourceId = true }
                 .testTag("custom_protocol_sheet"),
@@ -412,13 +439,6 @@ private fun CustomProtocolSheet(
                     singleLine = true,
                     modifier = Modifier.weight(1f),
                 )
-                OutlinedTextField(
-                    value = edgeMm,
-                    onValueChange = { edgeMm = it.filter(Char::isDigit).take(2) },
-                    label = { Text(stringResource(R.string.timer_custom_edge_mm)) },
-                    singleLine = true,
-                    modifier = Modifier.weight(1f),
-                )
             }
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(
@@ -435,10 +455,19 @@ private fun CustomProtocolSheet(
                     singleLine = true,
                     modifier = Modifier.weight(1f),
                 )
+            }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 OutlinedTextField(
                     value = setRest,
                     onValueChange = { setRest = it.filter(Char::isDigit).take(3) },
                     label = { Text(stringResource(R.string.timer_custom_set_rest_s)) },
+                    singleLine = true,
+                    modifier = Modifier.weight(1f),
+                )
+                OutlinedTextField(
+                    value = edgeMm,
+                    onValueChange = { edgeMm = it.filter(Char::isDigit).take(2) },
+                    label = { Text(stringResource(R.string.timer_custom_edge_mm)) },
                     singleLine = true,
                     modifier = Modifier.weight(1f),
                 )

@@ -38,6 +38,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -46,10 +47,12 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.northfield.cruxledger.R
 import com.northfield.cruxledger.domain.model.AppTier
+import com.northfield.cruxledger.domain.model.PurchaseResultState
 import com.northfield.cruxledger.ui.screens.BetaCanvasScreen
 import com.northfield.cruxledger.ui.screens.HangboardScreen
 import com.northfield.cruxledger.ui.screens.LogSendSheet
@@ -77,13 +80,15 @@ fun CruxLedgerRoot(
     val betaDraft by viewModel.betaDraft.collectAsStateWithLifecycle()
     val savedMarkups by viewModel.savedMarkups.collectAsStateWithLifecycle()
     val billingOffers by viewModel.billingOffers.collectAsStateWithLifecycle()
+    val purchaseState by viewModel.purchaseState.collectAsStateWithLifecycle()
+    val billingReady by viewModel.billingReady.collectAsStateWithLifecycle()
     val cloudSyncState by viewModel.cloudSyncState.collectAsStateWithLifecycle()
     val feedbackMessage by viewModel.feedbackMessage.collectAsStateWithLifecycle()
 
-    var currentTab by remember(requestedTab) { mutableStateOf(requestedTab) }
-    var showLogSendSheet by remember { mutableStateOf(false) }
-    var showSettingsSheet by remember { mutableStateOf(false) }
-    var showPaywallSheet by remember { mutableStateOf(false) }
+    var currentTab by rememberSaveable(requestedTab) { mutableStateOf(requestedTab) }
+    var showLogSendSheet by rememberSaveable { mutableStateOf(false) }
+    var showSettingsSheet by rememberSaveable { mutableStateOf(false) }
+    var showPaywallSheet by rememberSaveable { mutableStateOf(false) }
 
     val snackbarHostState = remember { SnackbarHostState() }
     val context = LocalContext.current
@@ -231,13 +236,18 @@ fun CruxLedgerRoot(
             ProUpgradeSheet(
                 activeTier = activeTier,
                 offers = billingOffers,
+                billingReady = billingReady,
+                purchaseState = purchaseState,
                 onSelectPurchase = { product ->
                     if (activity != null) {
                         viewModel.launchBillingPurchase(activity, product)
                     }
                 },
                 onRestorePurchases = viewModel::restorePurchases,
-                onDismiss = { showPaywallSheet = false },
+                onDismiss = {
+                    viewModel.clearPurchaseMessage()
+                    showPaywallSheet = false
+                },
             )
         }
     }
@@ -266,6 +276,11 @@ private fun EditorialHeader(
                     text = stringResource(R.string.app_name),
                     style = MaterialTheme.typography.headlineMedium,
                     color = MaterialTheme.colorScheme.onSurface,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier
+                        .weight(1f)
+                        .padding(end = 8.dp),
                 )
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Surface(

@@ -84,9 +84,17 @@ class HangboardTimerService : Service() {
                 TimerEngineRegistry.updateState { next }
                 playPhaseTransitionCue(prevPhase, next)
                 if (next.phase == HangPhase.COMPLETED) {
-                    stopSelfSafely()
+                    stopSelfDetachingNotification(next)
                 } else {
                     updateNotification(next)
+                }
+            }
+            ACTION_SYNC_NOTIFICATION -> {
+                val current = TimerEngineRegistry.state.value
+                if (current.phase == HangPhase.COMPLETED) {
+                    stopSelfDetachingNotification(current)
+                } else {
+                    updateNotification(current)
                 }
             }
             ACTION_STOP -> {
@@ -115,7 +123,7 @@ class HangboardTimerService : Service() {
                     playTickAudio(current, next)
                     updateNotification(next)
                     if (next.phase == HangPhase.COMPLETED) {
-                        releaseWakeLock()
+                        stopSelfDetachingNotification(next)
                         keepRunning = false
                     }
                 }
@@ -146,11 +154,11 @@ class HangboardTimerService : Service() {
 
     private fun promoteToForeground(state: HangTimerState) {
         val notification = buildNotification(state)
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
             startForeground(
                 NOTIFICATION_ID,
                 notification,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK,
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_SPECIAL_USE,
             )
         } else {
             startForeground(NOTIFICATION_ID, notification)
@@ -186,13 +194,13 @@ class HangboardTimerService : Service() {
             NotificationCompat.Action(
                 android.R.drawable.ic_media_pause,
                 getString(R.string.timer_btn_pause),
-                servicePendingIntent(ACTION_PAUSE, 1),
+                servicePendingIntent(ACTION_PAUSE, 1, foreground = false),
             )
         } else {
             NotificationCompat.Action(
                 android.R.drawable.ic_media_play,
                 getString(R.string.timer_btn_resume),
-                servicePendingIntent(ACTION_START_OR_RESUME, 2),
+                servicePendingIntent(ACTION_START_OR_RESUME, 2, foreground = true),
             )
         }
 
@@ -226,16 +234,29 @@ class HangboardTimerService : Service() {
             .build()
     }
 
-    private fun servicePendingIntent(action: String, reqCode: Int): PendingIntent {
+    private fun servicePendingIntent(
+        action: String,
+        reqCode: Int,
+        foreground: Boolean = false,
+    ): PendingIntent {
         val intent = Intent(this, HangboardTimerService::class.java).apply {
             this.action = action
         }
-        return PendingIntent.getService(
-            this,
-            reqCode,
-            intent,
-            PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
-        )
+        return if (foreground) {
+            PendingIntent.getForegroundService(
+                this,
+                reqCode,
+                intent,
+                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+            )
+        } else {
+            PendingIntent.getService(
+                this,
+                reqCode,
+                intent,
+                PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT,
+            )
+        }
     }
 
     private fun acquireWakeLock() {
@@ -257,6 +278,14 @@ class HangboardTimerService : Service() {
         }
     }
 
+    private fun stopSelfDetachingNotification(state: HangTimerState) {
+        tickerJob?.cancel()
+        releaseWakeLock()
+        updateNotification(state)
+        stopForeground(STOP_FOREGROUND_DETACH)
+        stopSelf()
+    }
+
     private fun stopSelfSafely() {
         tickerJob?.cancel()
         releaseWakeLock()
@@ -267,6 +296,7 @@ class HangboardTimerService : Service() {
     override fun onDestroy() {
         tickerJob?.cancel()
         releaseWakeLock()
+        tonePlayer.release()
         serviceScope.cancel()
         super.onDestroy()
     }
@@ -277,6 +307,7 @@ class HangboardTimerService : Service() {
         const val ACTION_START_OR_RESUME = "com.northfield.cruxledger.timer.START_OR_RESUME"
         const val ACTION_PAUSE = "com.northfield.cruxledger.timer.PAUSE"
         const val ACTION_SKIP = "com.northfield.cruxledger.timer.SKIP"
+        const val ACTION_SYNC_NOTIFICATION = "com.northfield.cruxledger.timer.SYNC_NOTIFICATION"
         const val ACTION_STOP = "com.northfield.cruxledger.timer.STOP"
 
         fun ensureChannel(context: Context) {
