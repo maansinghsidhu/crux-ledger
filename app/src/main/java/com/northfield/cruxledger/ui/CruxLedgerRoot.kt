@@ -52,7 +52,6 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.northfield.cruxledger.R
 import com.northfield.cruxledger.domain.model.AppTier
-import com.northfield.cruxledger.domain.model.PurchaseResultState
 import com.northfield.cruxledger.ui.screens.BetaCanvasScreen
 import com.northfield.cruxledger.ui.screens.HangboardScreen
 import com.northfield.cruxledger.ui.screens.LogSendSheet

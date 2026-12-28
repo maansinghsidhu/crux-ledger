@@ -52,11 +52,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.core.content.ContextCompat
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
 import com.northfield.cruxledger.R
 import com.northfield.cruxledger.domain.model.AppTier
 import com.northfield.cruxledger.domain.model.HangPhase
@@ -82,20 +82,20 @@ fun HangboardScreen(
     modifier: Modifier = Modifier,
 ) {
     var showCustomSheet by rememberSaveable { mutableStateOf(false) }
+    var promptedNotif by rememberSaveable { mutableStateOf(false) }
     val context = LocalContext.current
     val notifPermissionLauncher = rememberLauncherForActivityResult(
         contract = ActivityResultContracts.RequestPermission(),
-    ) {
-        onStartOrResume()
-    }
+    ) { }
     val triggerStartWithNotifCheck: () -> Unit = {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+        onStartOrResume()
+        if (!promptedNotif &&
+            Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
             ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) !=
             PackageManager.PERMISSION_GRANTED
         ) {
+            promptedNotif = true
             notifPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
-        } else {
-            onStartOrResume()
         }
     }
 
