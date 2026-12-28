@@ -85,7 +85,7 @@
     <string name="timer_btn_reset">重置</string>
     <string name="timer_protocols_heading">训练方案</string>
     <string name="timer_custom_protocol_cta">新建自定义</string>
-    <string name="timer_protocol_summary">%1$s秒挂板 / %2$s秒休息 · %3$d次 × %4$d组</string>
+    <string name="timer_protocol_summary">%1$d秒挂板 / %2$d秒休息 · %3$d次 × %4$d组</string>
     <string name="timer_edge_matrix_title" formatted="false">边缘深度 &amp; 负重百分比(%% BW)矩阵 (Pro)</string>
     <string name="timer_edge_matrix_locked" formatted="false">在 Pro 中追踪 20mm/15mm/10mm 边缘进阶及增重(%% BW)目标</string>
     <string name="timer_edge_depth_mm">边缘深度: %1$d mm</string>

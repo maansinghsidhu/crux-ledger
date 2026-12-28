@@ -85,7 +85,7 @@
     <string name="timer_btn_reset">초기화</string>
     <string name="timer_protocols_heading">프로토콜</string>
     <string name="timer_custom_protocol_cta">사용자 정의 생성</string>
-    <string name="timer_protocol_summary">%1$초 매달리기 / %2$초 휴식 · %3$d회 반복 × %4$d세트</string>
+    <string name="timer_protocol_summary">%1$d초 매달리기 / %2$d초 휴식 · %3$d회 반복 × %4$d세트</string>
     <string name="timer_edge_matrix_title" formatted="false">엣지 깊이 &amp; 중량 비율(%% BW) 매트릭스 (Pro)</string>
     <string name="timer_edge_matrix_locked" formatted="false">Pro에서 20mm/15mm/10mm 엣지 진행 상황 및 추가 중량(%% BW) 목표 추적</string>
     <string name="timer_edge_depth_mm">엣지: %1$d mm</string>

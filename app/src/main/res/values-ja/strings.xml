@@ -85,7 +85,7 @@
     <string name="timer_btn_reset">リセット</string>
     <string name="timer_protocols_heading">プロトコル</string>
     <string name="timer_custom_protocol_cta">カスタム作成</string>
-    <string name="timer_protocol_summary">%1$s秒ハング / %2$s秒レスト · %3$dレップ × %4$dセット</string>
+    <string name="timer_protocol_summary">%1$d秒ハング / %2$d秒レスト · %3$dレップ × %4$dセット</string>
     <string name="timer_edge_matrix_title" formatted="false">エッジ深さ &amp; 荷重割合(%% BW) マトリックス (Pro)</string>
     <string name="timer_edge_matrix_locked" formatted="false">Proで20mm/15mm/10mmのエッジ進行状況と追加荷重(%% BW)の目標を追跡</string>
     <string name="timer_edge_depth_mm">エッジ: %1$d mm</string>
