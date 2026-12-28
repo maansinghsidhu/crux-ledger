@@ -1,0 +1,13 @@
+CruxLedger è un registro offline-first per piramidi di gradi di arrampicata, un timer ripetitore hangboard e uno studio di markup foto beta vettoriale pensato per boulderer e scalatori sportivi.
+
+FUNZIONALITÀ GRATUITE ESSENZIALI (100% Offline, Senza Login Obbligatorio, Zero Pubblicità)
+• Piramide dei gradi interattiva: Registra le salite su tabelle unificate per Scala V (V0–V17), Font (4–9A) e YDS (5.6–5.15d) con punteggio di densità piramide pesato e tracciamento del bilanciamento base-apex.
+• Timer hangboard audio in primo piano: Countdown ad arco adatto alle mani bagnate di magnesio con segnali acustici sintetizzati, controlli schermata di blocco, blocco sveglia schermo, preset 7-3s/10-5s/Max-Hang e generatore di ripetitori personalizzati.
+• Canvas foto beta: Scegli le foto della parete tramite il selettore foto Android senza permessi invasivi, pizzica per zoomare e posiziona marcatori numerati per mano, piede, crux e fine con linee beta direzionali.
+• Backup aperti: Esporta registri CSV sicuri per le formule e backup JSON in qualsiasi momento.
+
+CRUXLEDGER PRO (Aggiornamento Opzionale)
+• Coach IA prese &amp; sequenza (Gemini Vision): Analizza le foto delle vie e i marcatori di presa per la suddivisione delle prese, suggerimenti sui gradi e focus mirato sull'hangboard.
+• Sincronizzazione cloud multi-dispositivo: Accesso Google opzionale con backup Cloud Firestore isolato per tenant.
+• Dossier salite stagionale in PDF: Esporta report puliti di allenamento e piramide.
+• Matrice profondità tacca &amp; carico % PC: Traccia le progressioni su tacche da 20mm/15mm/10mm.

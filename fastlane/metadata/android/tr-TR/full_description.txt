@@ -1,0 +1,15 @@
+CruxLedger, bouldercılar ve spor tırmanışçılar için geliştirilmiş çevrimdışı öncelikli bir tırmanış derece piramidi günlük defteri, hangboard tekrar zamanlayıcısı ve vektör beta fotoğraf işaretleme stüdyosudur.
+
+TEMEL ÜCRETSİZ ÖZELLİKLER (%100 Çevrimdışı, Zorunlu Giriş Yok, Sıfır Reklam)
+• İnteraktif Derece Piramidi: Ağırlıklı piramid yoğunluk puanlaması ve taban-tepe denge takibi ile V-Ölçeği (V0–V17), Font (4–9A) ve YDS (5.6–5.15d) birleşik tablolarında çıkışları kaydedin.
+• Ön Plan Hangboard Ses Zamanlayıcısı: Tebeşirli eller için uygun, sentezlenmiş ses uyarıları, kilit ekranı kontrolleri, ekran uyanık tutma kilidi, 7-3s/10-5s/Maks-Asılı ön ayarları ve özel tekrar oluşturucuya sahip yaylı geri sayım.
+• Beta Fotoğraf Tuvali: Android'in izinsiz Fotoğraf Seçicisi ile duvar fotoğrafları seçin, sıkıştırarak yakınlaştırın ve yönlü beta çizgileriyle numaralandırılmış El, Ayak, Kritik Nokta ve Bitiş tutamak işaretleri yerleştirin.
+• Açık Yedeklemeler: Formül güvenli CSV günlüklerini ve JSON yedeklemelerini istediğiniz zaman dışarı aktarın.
+
+CRUXLEDGER PRO (İsteğe Bağlı Yükseltme)
+• Yapay Zeka Tutamak &amp; Sekans Koçu (Gemini Vision): Tutamak dökümü, derece önerileri ve hedeflenen hangboard odağı için rota fotoğraflarını ve tutamak işaretlerini analiz edin.
+• Çoklu Cihaz Bulut Senkronizasyonu: Kiracı yalıtımlı Cloud Firestore yedeği ile isteğe bağlı Google ile Giriş Yap.
+• Sezonluk Çıkış Dosyası PDF'i: Temiz antrenman ve piramit raporlarını dışarı aktarın.
+• Çıta Derinliği &amp; % VKA Yük Matrisi: 20mm/15mm/10mm çıta ilerlemelerini takip edin.
+
+Tasarımı gereği gizlilik öncelikli: temel tırmanış günlükleri, zamanlayıcılar ve beta işaretlemeleri sıfır takipçiyle %100 çevrimdışı çalışır.

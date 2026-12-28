@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">Offline climbing pyramid, hangboard timer &amp; beta canvas</string>
+    <string name="nav_pyramid">Pyramid</string>
+    <string name="nav_timer">Hangboard</string>
+    <string name="nav_beta">Beta Canvas</string>
+    <string name="action_studio_settings">Studio Settings</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">FREE</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">Hangboard</string>
+    <string name="shortcut_start_timer_long">Start Hangboard Timer</string>
+    <string name="shortcut_log_send_short">Log Send</string>
+    <string name="shortcut_log_send_long">Log Climbing Send</string>
+    <string name="widget_description">Grade pyramid density score, apex grade &amp; total sends</string>
+    <string name="widget_density_label">Density</string>
+    <string name="widget_sends_label">Sends</string>
+    <string name="widget_apex_label">Apex</string>
+    <string name="widget_open_cta">Open Ledger</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">Grade Pyramid</string>
+    <string name="pyramid_density_score">Pyramid Density</string>
+    <string name="pyramid_apex_grade">Apex Grade</string>
+    <string name="pyramid_total_sends">Total Sends</string>
+    <string name="pyramid_base_ratio">Base Ratio</string>
+    <string name="pyramid_balance_healthy">Balanced foundation</string>
+    <string name="pyramid_balance_top_heavy">Build base volume</string>
+    <string name="pyramid_scale_v">V-Scale</string>
+    <string name="pyramid_scale_font">Font</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">Boulder</string>
+    <string name="pyramid_discipline_sport">Sport</string>
+    <string name="pyramid_clear_filter">Show all grades</string>
+    <string name="pyramid_filter_active">Filtered: %1$s</string>
+    <string name="pyramid_log_send_cta">Log Send</string>
+    <string name="pyramid_recent_sends">Sends Ledger</string>
+    <string name="pyramid_empty_title">No sends logged yet</string>
+    <string name="pyramid_empty_body">Record your first boulder or sport send to shape your grade pyramid and base-to-apex ratio.</string>
+    <string name="pyramid_season_compare_title">Season Comparison (Pro)</string>
+    <string name="pyramid_season_current">Current 90d: %1$d sends</string>
+    <string name="pyramid_season_previous">Prior 90d: %1$d sends</string>
+    <string name="pyramid_season_locked">Unlock multi-season pyramid delta &amp; PDF dossier in Pro</string>
+    <string name="pyramid_grade_equiv">Equiv: %1$s</string>
+    <string name="pyramid_delete_confirm_title">Delete send?</string>
+    <string name="pyramid_delete_confirm_body">Remove %1$s (%2$s) from your local pyramid ledger?</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_close">Close</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">Log New Send</string>
+    <string name="log_send_route_label">Route or Boulder Name</string>
+    <string name="log_send_route_hint">e.g. Midnight Lightning</string>
+    <string name="log_send_crag_label">Crag or Gym</string>
+    <string name="log_send_crag_hint">e.g. Camp 4 / Local Gym</string>
+    <string name="log_send_grade_label">Grade</string>
+    <string name="log_send_style_label">Send Style</string>
+    <string name="log_send_attempts_label">Attempts</string>
+    <string name="log_send_notes_label">Beta Notes</string>
+    <string name="style_onsight">Onsight</string>
+    <string name="style_flash">Flash</string>
+    <string name="style_redpoint">Redpoint</string>
+    <string name="style_repeat">Repeat</string>
+    <string name="validation_route_required">Enter a route or boulder name</string>
+    <string name="msg_send_saved">Send logged to pyramid</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">Hangboard Studio</string>
+    <string name="timer_phase_idle">READY</string>
+    <string name="timer_phase_prep">PREP</string>
+    <string name="timer_phase_hang">HANG</string>
+    <string name="timer_phase_rest">REST</string>
+    <string name="timer_phase_set_rest">SET REST</string>
+    <string name="timer_phase_completed">COMPLETE</string>
+    <string name="timer_rep_counter">Rep %1$d/%2$d · Set %3$d/%4$d</string>
+    <string name="timer_btn_start">Start</string>
+    <string name="timer_btn_pause">Pause</string>
+    <string name="timer_btn_resume">Resume</string>
+    <string name="timer_btn_skip">Skip</string>
+    <string name="timer_btn_reset">Reset</string>
+    <string name="timer_protocols_heading">Protocols</string>
+    <string name="timer_custom_protocol_cta">New Custom</string>
+    <string name="timer_protocol_summary">%1$ds hang / %2$ds rest · %3$d reps × %4$d sets</string>
+    <string name="timer_edge_matrix_title" formatted="false">Edge-Depth &amp; % BW Load Matrix (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">Track 20mm/15mm/10mm edge progressions and added % BW targets in Pro</string>
+    <string name="timer_edge_depth_mm">Edge: %1$d mm</string>
+    <string name="timer_added_load_kg">Added Load: %1$.1f kg (%2$d%% BW)</string>
+    <string name="timer_custom_sheet_title">Create Custom Protocol</string>
+    <string name="timer_custom_name">Protocol Name</string>
+    <string name="timer_custom_hang_s">Hang (sec)</string>
+    <string name="timer_custom_rest_s">Rest (sec)</string>
+    <string name="timer_custom_reps">Reps / Set</string>
+    <string name="timer_custom_sets">Sets</string>
+    <string name="timer_custom_set_rest_s">Set Rest (sec)</string>
+    <string name="timer_custom_edge_mm">Edge Depth (mm)</string>
+    <string name="timer_notif_channel">Hangboard Timer</string>
+    <string name="timer_notif_channel_desc">Live hangboard repeater countdown and lock-screen controls</string>
+    <string name="timer_notif_stop">Stop</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">Beta Photo Canvas</string>
+    <string name="beta_pick_photo">Pick Wall Photo</string>
+    <string name="beta_sample_wall">Sample Wall</string>
+    <string name="beta_save_markup">Save Beta</string>
+    <string name="beta_undo_marker">Undo</string>
+    <string name="beta_clear_markers">Clear</string>
+    <string name="beta_reset_zoom">Reset View</string>
+    <string name="beta_role_hand">Hand</string>
+    <string name="beta_role_foot">Foot</string>
+    <string name="beta_role_crux">Crux</string>
+    <string name="beta_role_finish">Finish</string>
+    <string name="beta_hint_tap">Tap wall to place numbered holds · Pinch to zoom</string>
+    <string name="beta_saved_count">%1$d holds marked</string>
+    <string name="beta_saved_sheets_title">Saved Beta Sheets</string>
+    <string name="beta_sheet_name_label">Problem Title</string>
+    <string name="beta_ai_coach_title">AI Hold &amp; Sequence Coach</string>
+    <string name="beta_ai_analyze_cta">Analyze Sequence</string>
+    <string name="beta_ai_analyzing">Analyzing holds &amp; beta line…</string>
+    <string name="beta_ai_locked">Unlock Gemini Vision hold breakdown &amp; crux sequence coaching in Pro</string>
+    <string name="beta_ai_suggested_grade">Suggested Slot: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">Training Focus: %1$s</string>
+    <string name="beta_msg_saved">Beta markup saved locally</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">Studio &amp; Backup</string>
+    <string name="settings_section_appearance">Appearance &amp; Scales</string>
+    <string name="settings_dynamic_color">Material You Dynamic Color</string>
+    <string name="settings_default_scale">Default Grade System</string>
+    <string name="settings_audio_cues">Hangboard Tone Cues</string>
+    <string name="settings_keep_screen_on">Keep Screen Awake on Timer</string>
+    <string name="settings_body_weight">Body Weight (kg)</string>
+    <string name="settings_section_export">Offline Backups &amp; Dossier</string>
+    <string name="settings_export_csv">Export Sends CSV</string>
+    <string name="settings_export_json">Export JSON Backup</string>
+    <string name="settings_import_json">Import JSON Backup</string>
+    <string name="settings_export_pdf">Export Pro Send Dossier PDF</string>
+    <string name="settings_section_cloud">Cloud Sync (Pro Optional)</string>
+    <string name="settings_cloud_signed_out">Offline-only mode. Optional Google Sign-In backs up sends &amp; beta sheets.</string>
+    <string name="settings_cloud_sign_in">Sign in with Google</string>
+    <string name="settings_cloud_sync_now">Sync Now</string>
+    <string name="settings_cloud_sign_out">Sign Out</string>
+    <string name="settings_section_qa">Subscription &amp; QA Preview</string>
+    <string name="settings_pro_preview_toggle">Test Pro Preview (Offline QA)</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="msg_export_success">Saved export: %1$s</string>
+    <string name="msg_import_success">Imported %1$d records</string>
+    <string name="msg_cloud_unavailable">Cloud sync requires Google sign-in and network</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">Train smarter with AI route analysis, encrypted cloud sync, seasonal PDF dossiers, and edge-depth matrices.</string>
+    <string name="paywall_feature_ai">AI Hold &amp; Crux Sequence Coach (Gemini Vision)</string>
+    <string name="paywall_feature_sync">Multi-device Firebase Cloud Sync &amp; Backup</string>
+    <string name="paywall_feature_pdf">Seasonal Training &amp; Send Dossier PDF Export</string>
+    <string name="paywall_feature_matrix" formatted="false">Edge-Depth &amp; % BW Added-Weight Progression Matrix</string>
+    <string name="paywall_plan_monthly">Monthly</string>
+    <string name="paywall_price_monthly">$4.99 / mo</string>
+    <string name="paywall_plan_yearly">Annual · Best Value</string>
+    <string name="paywall_price_yearly">$34.99 / yr</string>
+    <string name="paywall_plan_lifetime">Lifetime Unlock</string>
+    <string name="paywall_price_lifetime">$59.99 once</string>
+    <string name="paywall_subscribe_cta">Continue with Selected Plan</string>
+    <string name="paywall_restore_cta">Restore Purchases</string>
+    <string name="paywall_active_status">CruxLedger Pro is active</string>
+    <string name="paywall_billing_unavailable">Play Billing unavailable offline — use QA Pro Preview in Studio Settings to test Pro features.</string>
+</resources>

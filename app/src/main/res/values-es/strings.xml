@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">Pirámide de escalada offline, temporizador de suspensiones y lienzo de beta</string>
+    <string name="nav_pyramid">Pirámide</string>
+    <string name="nav_timer">Suspensiones</string>
+    <string name="nav_beta">Lienzo Beta</string>
+    <string name="action_studio_settings">Ajustes de estudio</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">GRATIS</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">Suspensiones</string>
+    <string name="shortcut_start_timer_long">Iniciar temporizador de suspensiones</string>
+    <string name="shortcut_log_send_short">Registrar encadenamiento</string>
+    <string name="shortcut_log_send_long">Registrar encadenamiento de vía</string>
+    <string name="widget_description">Puntuación de densidad de pirámide, grado ápice y encadenamientos totales</string>
+    <string name="widget_density_label">Densidad</string>
+    <string name="widget_sends_label">Enca.</string>
+    <string name="widget_apex_label">Ápice</string>
+    <string name="widget_open_cta">Abrir registro</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">Pirámide de grados</string>
+    <string name="pyramid_density_score">Densidad de pirámide</string>
+    <string name="pyramid_apex_grade">Grado ápice</string>
+    <string name="pyramid_total_sends">Encadenamientos totales</string>
+    <string name="pyramid_base_ratio">Relación de base</string>
+    <string name="pyramid_balance_healthy">Cimiento equilibrado</string>
+    <string name="pyramid_balance_top_heavy">Construir volumen de base</string>
+    <string name="pyramid_scale_v">V-Scale</string>
+    <string name="pyramid_scale_font">Font</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">Bloque</string>
+    <string name="pyramid_discipline_sport">Deportiva</string>
+    <string name="pyramid_clear_filter">Mostrar todos los grados</string>
+    <string name="pyramid_filter_active">Filtrado: %1$s</string>
+    <string name="pyramid_log_send_cta">Registrar encadenamiento</string>
+    <string name="pyramid_recent_sends">Registro de encadenamientos</string>
+    <string name="pyramid_empty_title">Aún no hay encadenamientos registrados</string>
+    <string name="pyramid_empty_body">Registra tu primer bloque o vía para dar forma a tu pirámide de grados y relación base-ápice.</string>
+    <string name="pyramid_season_compare_title">Comparación de temporada (Pro)</string>
+    <string name="pyramid_season_current">90 días actual: %1$d encadenamientos</string>
+    <string name="pyramid_season_previous">90 días previos: %1$d encadenamientos</string>
+    <string name="pyramid_season_locked">Desbloquea delta de pirámide multi-temporada y dossier PDF en Pro</string>
+    <string name="pyramid_grade_equiv">Equiv: %1$s</string>
+    <string name="pyramid_delete_confirm_title">¿Eliminar encadenamiento?</string>
+    <string name="pyramid_delete_confirm_body">¿Eliminar %1$s (%2$s) de tu registro de pirámide local?</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_close">Cerrar</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">Registrar nuevo encadenamiento</string>
+    <string name="log_send_route_label">Nombre de ruta o bloque</string>
+    <string name="log_send_route_hint">ej. Midnight Lightning</string>
+    <string name="log_send_crag_label">Escuela o rocódromo</string>
+    <string name="log_send_crag_hint">ej. Camp 4 / Rocódromo Local</string>
+    <string name="log_send_grade_label">Grado</string>
+    <string name="log_send_style_label">Estilo de encadenamiento</string>
+    <string name="log_send_attempts_label">Intentos</string>
+    <string name="log_send_notes_label">Notas de beta</string>
+    <string name="style_onsight">Onsight</string>
+    <string name="style_flash">Flash</string>
+    <string name="style_redpoint">Redpoint</string>
+    <string name="style_repeat">Repetición</string>
+    <string name="validation_route_required">Introduce un nombre de ruta o bloque</string>
+    <string name="msg_send_saved">Encadenamiento guardado en la pirámide</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">Estudio de suspensiones</string>
+    <string name="timer_phase_idle">LISTO</string>
+    <string name="timer_phase_prep">PREP</string>
+    <string name="timer_phase_hang">SUSPENSIÓN</string>
+    <string name="timer_phase_rest">DESCANSO</string>
+    <string name="timer_phase_set_rest">DESC. SERIE</string>
+    <string name="timer_phase_completed">COMPLETADO</string>
+    <string name="timer_rep_counter">Rep %1$d/%2$d · Serie %3$d/%4$d</string>
+    <string name="timer_btn_start">Iniciar</string>
+    <string name="timer_btn_pause">Pausar</string>
+    <string name="timer_btn_resume">Reanudar</string>
+    <string name="timer_btn_skip">Saltar</string>
+    <string name="timer_btn_reset">Reiniciar</string>
+    <string name="timer_protocols_heading">Protocolos</string>
+    <string name="timer_custom_protocol_cta">Nuevo personalizado</string>
+    <string name="timer_protocol_summary">%1$ds suspensión / %2$ds descanso · %3$d reps × %4$d series</string>
+    <string name="timer_edge_matrix_title" formatted="false">Matriz de profundidad de regleta y carga % PC (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">Rastrea progresiones de regletas de 20mm/15mm/10mm y objetivos de % de peso corporal en Pro</string>
+    <string name="timer_edge_depth_mm">Regleta: %1$d mm</string>
+    <string name="timer_added_load_kg">Carga añadida: %1$.1f kg (%2$d%% PC)</string>
+    <string name="timer_custom_sheet_title">Crear protocolo personalizado</string>
+    <string name="timer_custom_name">Nombre de protocolo</string>
+    <string name="timer_custom_hang_s">Suspensión (seg)</string>
+    <string name="timer_custom_rest_s">Descanso (seg)</string>
+    <string name="timer_custom_reps">Reps / Serie</string>
+    <string name="timer_custom_sets">Series</string>
+    <string name="timer_custom_set_rest_s">Descanso de serie (seg)</string>
+    <string name="timer_custom_edge_mm">Profundidad de regleta (mm)</string>
+    <string name="timer_notif_channel">Temporizador de suspensiones</string>
+    <string name="timer_notif_channel_desc">Cuenta atrás de repetidor de suspensiones y controles en pantalla de bloqueo</string>
+    <string name="timer_notif_stop">Detener</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">Lienzo de foto beta</string>
+    <string name="beta_pick_photo">Elegir foto de pared</string>
+    <string name="beta_sample_wall">Pared de muestra</string>
+    <string name="beta_save_markup">Guardar beta</string>
+    <string name="beta_undo_marker">Deshacer</string>
+    <string name="beta_clear_markers">Limpiar</string>
+    <string name="beta_reset_zoom">Restablecer vista</string>
+    <string name="beta_role_hand">Mano</string>
+    <string name="beta_role_foot">Pie</string>
+    <string name="beta_role_crux">Crux</string>
+    <string name="beta_role_finish">Fin</string>
+    <string name="beta_hint_tap">Toca la pared para colocar presas numeradas · Pellizca para zoom</string>
+    <string name="beta_saved_count">%1$d presas marcadas</string>
+    <string name="beta_saved_sheets_title">Hojas de beta guardadas</string>
+    <string name="beta_sheet_name_label">Título del problema</string>
+    <string name="beta_ai_coach_title">Entrenador IA de presas y secuencia</string>
+    <string name="beta_ai_analyze_cta">Analizar secuencia</string>
+    <string name="beta_ai_analyzing">Analizando presas y línea de beta…</string>
+    <string name="beta_ai_locked">Desbloquea el desglose de presas de Gemini Vision y entrenamiento de crux en Pro</string>
+    <string name="beta_ai_suggested_grade">Grado sugerido: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">Enfoque de entrenamiento: %1$s</string>
+    <string name="beta_msg_saved">Marcado de beta guardado localmente</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">Estudio y respaldo</string>
+    <string name="settings_section_appearance">Apariencia y escalas</string>
+    <string name="settings_dynamic_color">Color dinámico Material You</string>
+    <string name="settings_default_scale">Sistema de grado predeterminado</string>
+    <string name="settings_audio_cues">Tonos acústicos de suspensión</string>
+    <string name="settings_keep_screen_on">Mantener pantalla activa en temporizador</string>
+    <string name="settings_body_weight">Peso corporal (kg)</string>
+    <string name="settings_section_export">Respaldos offline y dossier</string>
+    <string name="settings_export_csv">Exportar CSV de encadenamientos</string>
+    <string name="settings_export_json">Exportar respaldo JSON</string>
+    <string name="settings_import_json">Importar respaldo JSON</string>
+    <string name="settings_export_pdf">Exportar PDF de dossier Pro</string>
+    <string name="settings_section_cloud">Sincronización en la nube (Pro opcional)</string>
+    <string name="settings_cloud_signed_out">Modo solo offline. El inicio de sesión opcional con Google respalda encadenamientos y hojas de beta.</string>
+    <string name="settings_cloud_sign_in">Iniciar sesión con Google</string>
+    <string name="settings_cloud_sync_now">Sincronizar ahora</string>
+    <string name="settings_cloud_sign_out">Cerrar sesión</string>
+    <string name="settings_section_qa">Suscripción y vista previa QA</string>
+    <string name="settings_pro_preview_toggle">Probar vista previa Pro (QA offline)</string>
+    <string name="settings_privacy_policy">Política de Privacidad</string>
+    <string name="msg_export_success">Exportación guardada: %1$s</string>
+    <string name="msg_import_success">%1$d registros importados</string>
+    <string name="msg_cloud_unavailable">La sincronización en la nube requiere inicio de sesión con Google y red</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">Entrena de forma más inteligente con análisis de rutas por IA, sincronización en la nube cifrada, dossiers PDF estacionales y matrices de profundidad de regleta.</string>
+    <string name="paywall_feature_ai">Entrenador IA de presas y secuencia de crux (Gemini Vision)</string>
+    <string name="paywall_feature_sync">Sincronización y respaldo en la nube de Firebase multidispositivo</string>
+    <string name="paywall_feature_pdf">Exportación de PDF de entrenamiento estacional y dossier de encadenamientos</string>
+    <string name="paywall_feature_matrix" formatted="false">Matriz de progresión de peso añadido % PC y profundidad de regleta</string>
+    <string name="paywall_plan_monthly">Mensual</string>
+    <string name="paywall_price_monthly">4,99 $ / mes</string>
+    <string name="paywall_plan_yearly">Anual · Mejor valor</string>
+    <string name="paywall_price_yearly">34,99 $ / año</string>
+    <string name="paywall_plan_lifetime">Desbloqueo vitalicio</string>
+    <string name="paywall_price_lifetime">59,99 $ pago único</string>
+    <string name="paywall_subscribe_cta">Continuar con el plan seleccionado</string>
+    <string name="paywall_restore_cta">Restaurar compras</string>
+    <string name="paywall_active_status">CruxLedger Pro está activo</string>
+    <string name="paywall_billing_unavailable">Facturación de Google Play no disponible offline — usa la vista previa Pro de QA en los ajustes de estudio para probar funciones Pro.</string>
+</resources>

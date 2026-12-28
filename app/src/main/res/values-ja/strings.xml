@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">CruxLedger</string>
+    <string name="app_tagline">オフラインクライミングピラミッド、ハングボードタイマー＆ムーブ解説キャンバス</string>
+    <string name="nav_pyramid">ピラミッド</string>
+    <string name="nav_timer">ハングボード</string>
+    <string name="nav_beta">ムーブキャンバス</string>
+    <string name="action_studio_settings">スタジオ設定</string>
+    <string name="action_upgrade_pro">Pro</string>
+    <string name="tier_badge_free">FREE</string>
+    <string name="tier_badge_pro">PRO</string>
+
+    <!-- App Shortcuts & Widget -->
+    <string name="shortcut_start_timer_short">ハングボード</string>
+    <string name="shortcut_start_timer_long">ハングボードタイマーを開始</string>
+    <string name="shortcut_log_send_short">完登を記録</string>
+    <string name="shortcut_log_send_long">クライミングの完登を記録</string>
+    <string name="widget_description">グレードピラミッド密度スコア、最高グレード＆総完登数</string>
+    <string name="widget_density_label">密度</string>
+    <string name="widget_sends_label">完登数</string>
+    <string name="widget_apex_label">最高峰</string>
+    <string name="widget_open_cta">台帳を開く</string>
+
+    <!-- Pyramid Screen -->
+    <string name="pyramid_title">グレードピラミッド</string>
+    <string name="pyramid_density_score">ピラミッド密度</string>
+    <string name="pyramid_apex_grade">最高グレード</string>
+    <string name="pyramid_total_sends">総完登数</string>
+    <string name="pyramid_base_ratio">ベース比率</string>
+    <string name="pyramid_balance_healthy">バランスの取れた基盤</string>
+    <string name="pyramid_balance_top_heavy">ベースのボリュームを増やしましょう</string>
+    <string name="pyramid_scale_v">Vスケール</string>
+    <string name="pyramid_scale_font">Font</string>
+    <string name="pyramid_scale_yds">YDS</string>
+    <string name="pyramid_discipline_boulder">ボルダリング</string>
+    <string name="pyramid_discipline_sport">リード</string>
+    <string name="pyramid_clear_filter">すべてのグレードを表示</string>
+    <string name="pyramid_filter_active">フィルター中: %1$s</string>
+    <string name="pyramid_log_send_cta">完登を記録</string>
+    <string name="pyramid_recent_sends">完登台帳</string>
+    <string name="pyramid_empty_title">まだ完登が記録されていません</string>
+    <string name="pyramid_empty_body">最初のボルダーまたはリードの完登を記録して、グレードピラミッドとベース・エイペックス比率を構築しましょう。</string>
+    <string name="pyramid_season_compare_title">シーズン比較 (Pro)</string>
+    <string name="pyramid_season_current">現在90日間: %1$d 完登</string>
+    <string name="pyramid_season_previous">前期90日間: %1$d 完登</string>
+    <string name="pyramid_season_locked">Proでマルチシーズンピラミッドの差分とPDF詳細レポートをアンロック</string>
+    <string name="pyramid_grade_equiv">相当: %1$s</string>
+    <string name="pyramid_delete_confirm_title">完登を削除しますか？</string>
+    <string name="pyramid_delete_confirm_body">ローカルピラミッド台帳から %1$s (%2$s) を削除しますか？</string>
+    <string name="action_delete">削除</string>
+    <string name="action_cancel">キャンセル</string>
+    <string name="action_save">保存</string>
+    <string name="action_close">閉じる</string>
+
+    <!-- Log Send Sheet -->
+    <string name="log_send_title">新規完登を記録</string>
+    <string name="log_send_route_label">ルート名または課題名</string>
+    <string name="log_send_route_hint">例: Midnight Lightning</string>
+    <string name="log_send_crag_label">岩場またはジム</string>
+    <string name="log_send_crag_hint">例: Camp 4 / ローカルジム</string>
+    <string name="log_send_grade_label">グレード</string>
+    <string name="log_send_style_label">完登スタイル</string>
+    <string name="log_send_attempts_label">トライ回数</string>
+    <string name="log_send_notes_label">ムーブメモ</string>
+    <string name="style_onsight">オンサイト</string>
+    <string name="style_flash">フラッシュ</string>
+    <string name="style_redpoint">レッドポイント</string>
+    <string name="style_repeat">再登</string>
+    <string name="validation_route_required">ルート名または課題名を入力してください</string>
+    <string name="msg_send_saved">完登をピラミッドに記録しました</string>
+
+    <!-- Hangboard Timer Screen -->
+    <string name="timer_title">ハングボードスタジオ</string>
+    <string name="timer_phase_idle">準備完了</string>
+    <string name="timer_phase_prep">プレップ</string>
+    <string name="timer_phase_hang">ハング</string>
+    <string name="timer_phase_rest">レスト</string>
+    <string name="timer_phase_set_rest">セット間レスト</string>
+    <string name="timer_phase_completed">完了</string>
+    <string name="timer_rep_counter">レップ %1$d/%2$d · セット %3$d/%4$d</string>
+    <string name="timer_btn_start">スタート</string>
+    <string name="timer_btn_pause">一時停止</string>
+    <string name="timer_btn_resume">再開</string>
+    <string name="timer_btn_skip">スキップ</string>
+    <string name="timer_btn_reset">リセット</string>
+    <string name="timer_protocols_heading">プロトコル</string>
+    <string name="timer_custom_protocol_cta">カスタム作成</string>
+    <string name="timer_protocol_summary">%1$d秒ハング / %2$d秒レスト · %3$dレップ × %4$dセット</string>
+    <string name="timer_edge_matrix_title" formatted="false">エッジ深さ &amp; 荷重割合(%% BW) マトリックス (Pro)</string>
+    <string name="timer_edge_matrix_locked" formatted="false">Proで20mm/15mm/10mmのエッジ進行状況と追加荷重(%% BW)の目標を追跡</string>
+    <string name="timer_edge_depth_mm">エッジ: %1$d mm</string>
+    <string name="timer_added_load_kg">追加荷重: %1$.1f kg (%2$d%% BW)</string>
+    <string name="timer_custom_sheet_title">カスタムプロトコルを作成</string>
+    <string name="timer_custom_name">プロトコル名</string>
+    <string name="timer_custom_hang_s">ハング (秒)</string>
+    <string name="timer_custom_rest_s">レスト (秒)</string>
+    <string name="timer_custom_reps">レップ数 / セット</string>
+    <string name="timer_custom_sets">セット数</string>
+    <string name="timer_custom_set_rest_s">セット間レスト (秒)</string>
+    <string name="timer_custom_edge_mm">エッジ深さ (mm)</string>
+    <string name="timer_notif_channel">ハングボードタイマー</string>
+    <string name="timer_notif_channel_desc">ライブハングボードリピーターカウントダウンとロック画面コントロール</string>
+    <string name="timer_notif_stop">停止</string>
+
+    <!-- Beta Photo Canvas Screen -->
+    <string name="beta_title">ムーブ写真キャンバス</string>
+    <string name="beta_pick_photo">壁の写真を選択</string>
+    <string name="beta_sample_wall">サンプルウォール</string>
+    <string name="beta_save_markup">ムーブを保存</string>
+    <string name="beta_undo_marker">元に戻す</string>
+    <string name="beta_clear_markers">クリア</string>
+    <string name="beta_reset_zoom">表示をリセット</string>
+    <string name="beta_role_hand">手</string>
+    <string name="beta_role_foot">足</string>
+    <string name="beta_role_crux">核心</string>
+    <string name="beta_role_finish">完登</string>
+    <string name="beta_hint_tap">壁をタップして番号付きホールドを配置 · ピンチでズーム</string>
+    <string name="beta_saved_count">%1$d個のホールドマーク済み</string>
+    <string name="beta_saved_sheets_title">保存されたムーブシート</string>
+    <string name="beta_sheet_name_label">課題タイトル</string>
+    <string name="beta_ai_coach_title">AI ホールド &amp; ムーブコーチ</string>
+    <string name="beta_ai_analyze_cta">ムーブを分析</string>
+    <string name="beta_ai_analyzing">ホールドとムーブ線を分析中…</string>
+    <string name="beta_ai_locked">ProでGemini Visionのホールド分析と核心ムーブコーチングをアンロック</string>
+    <string name="beta_ai_suggested_grade">推奨グレード: %1$s (%2$s)</string>
+    <string name="beta_ai_focus">トレーニングフォーカス: %1$s</string>
+    <string name="beta_msg_saved">ムーブマーアップをローカルに保存しました</string>
+
+    <!-- Settings & Export -->
+    <string name="settings_title">スタジオ &amp; バックアップ</string>
+    <string name="settings_section_appearance">外観 &amp; グレード体系</string>
+    <string name="settings_dynamic_color">Material You ダイナミックカラー</string>
+    <string name="settings_default_scale">デフォルトのグレードシステム</string>
+    <string name="settings_audio_cues">ハングボード音声合図</string>
+    <string name="settings_keep_screen_on">タイマー作動中は画面を常時ON</string>
+    <string name="settings_body_weight">体重 (kg)</string>
+    <string name="settings_section_export">オフラインバックアップ &amp; レポート</string>
+    <string name="settings_export_csv">完登CSVをエクスポート</string>
+    <string name="settings_export_json">JSONバックアップをエクスポート</string>
+    <string name="settings_import_json">JSONバックアップをインポート</string>
+    <string name="settings_export_pdf">Pro完登詳細PDFをエクスポート</string>
+    <string name="settings_section_cloud">クラウド同期 (Proオプション)</string>
+    <string name="settings_cloud_signed_out">オフライン専用モード。Googleサインイン(任意)により完登データとムーブシートがバックアップされます。</string>
+    <string name="settings_cloud_sign_in">Googleでサインイン</string>
+    <string name="settings_cloud_sync_now">今すぐ同期</string>
+    <string name="settings_cloud_sign_out">サインアウト</string>
+    <string name="settings_section_qa">サブスクリプション &amp; QAプレビュー</string>
+    <string name="settings_pro_preview_toggle">Proプレビューをテスト (オフラインQA)</string>
+    <string name="settings_privacy_policy">プライバシーポリシー</string>
+    <string name="msg_export_success">エクスポートを保存しました: %1$s</string>
+    <string name="msg_import_success">%1$d件のレコードをインポートしました</string>
+    <string name="msg_cloud_unavailable">クラウド同期にはGoogleサインインとネットワークが必要です</string>
+
+    <!-- Paywall -->
+    <string name="paywall_title">CruxLedger Pro</string>
+    <string name="paywall_subtitle">AIルート分析、暗号化クラウド同期、シーズンPDF詳細、エッジマトリックスでよりスマートにトレーニング。</string>
+    <string name="paywall_feature_ai">AIホールド &amp; 核心ムーブコーチ (Gemini Vision)</string>
+    <string name="paywall_feature_sync">マルチデバイス Firebaseクラウド同期 &amp; バックアップ</string>
+    <string name="paywall_feature_pdf">シーズン別トレーニング &amp; 完登詳細PDFエクスポート</string>
+    <string name="paywall_feature_matrix" formatted="false">エッジ深さ &amp; 追加荷重(%% BW) 進行マトリックス</string>
+    <string name="paywall_plan_monthly">月額</string>
+    <string name="paywall_price_monthly">¥750 / 月</string>
+    <string name="paywall_plan_yearly">年間 · お得</string>
+    <string name="paywall_price_yearly">¥5,400 / 年</string>
+    <string name="paywall_plan_lifetime">買い切り</string>
+    <string name="paywall_price_lifetime">¥9,200 一回限り</string>
+    <string name="paywall_subscribe_cta">選択したプランで続ける</string>
+    <string name="paywall_restore_cta">購入を復元</string>
+    <string name="paywall_active_status">CruxLedger Proは有効です</string>
+    <string name="paywall_billing_unavailable">オフライン時はGoogle Play課金を利用できません。スタジオ設定のQA ProプレビューでPro機能をお試しください。</string>
+</resources>

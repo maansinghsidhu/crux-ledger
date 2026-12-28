@@ -1,0 +1,5 @@
+Rilis awal CruxLedger:
+- Piramid Grade Interaktif dengan konversi V-Scale, Font, dan YDS
+- Timer Repeater Hangboard Foreground dengan kontrol layar kunci
+- Kanvas Markup Foto Beta Pan/Zoom dengan penanda hold bernomor
+- Widget Glance Layar Beranda, Pintasan Aplikasi, ekspor CSV/JSON &amp; alat Pro opsional

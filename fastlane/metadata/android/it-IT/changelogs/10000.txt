@@ -1,0 +1,5 @@
+Prima versione di CruxLedger:
+- Piramide dei gradi interattiva con conversione Scala V, Font e YDS
+- Timer ripetitore hangboard in primo piano con controlli sulla schermata di blocco
+- Canvas markup foto beta panoramico/zoomabile con marcatori di presa numerati
+- Widget schermata iniziale, scorciatoie app, esportazione CSV/JSON &amp; strumenti Pro opzionali

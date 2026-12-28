@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="start_hangboard_timer"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_start_timer_short"
+        android:shortcutLongLabel="@string/shortcut_start_timer_long">
+        <intent
+            android:action="com.northfield.cruxledger.ACTION_START_TIMER"
+            android:targetPackage="com.northfield.cruxledger"
+            android:targetClass="com.northfield.cruxledger.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="log_send"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_log_send_short"
+        android:shortcutLongLabel="@string/shortcut_log_send_long">
+        <intent
+            android:action="com.northfield.cruxledger.ACTION_LOG_SEND"
+            android:targetPackage="com.northfield.cruxledger"
+            android:targetClass="com.northfield.cruxledger.MainActivity" />
+    </shortcut>
+</shortcuts>

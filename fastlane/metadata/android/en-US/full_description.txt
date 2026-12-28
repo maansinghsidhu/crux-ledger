@@ -1,0 +1,16 @@
+CruxLedger is an offline-first climbing grade pyramid logbook, hangboard repeater timer, and beta photo markup studio built for boulderers and sport climbers.
+
+CORE FREE FEATURES (100% Offline, No Forced Login, Zero Ads)
+• Interactive Grade Pyramid: Log sends across unified V-Scale (V0–V17), Font (4–9A), and YDS (5.6–5.15d) tables with weighted Pyramid Density scoring and base-to-apex balance tracking.
+• Foreground Hangboard Audio Timer: Chalk-hand-friendly arc countdown with synthesized tone cues, lock-screen controls, screen wake-lock, 7-3s/10-5s/Max-Hang presets, and custom repeater builder.
+• Beta Photo Canvas: Pick wall photos with Android's permissionless Photo Picker, pinch-zoom, and place numbered Hand, Foot, Crux, and Finish hold markers with directional beta splines.
+• Static App Shortcuts & Home Widget: Jump straight into Hangboard Timer or Log Send, and view Pyramid Density right from your home screen.
+• Open Backups: Export formula-safe CSV logs and JSON backups anytime.
+
+CRUXLEDGER PRO (Optional Upgrade)
+• AI Hold & Sequence Coach (Gemini Vision): Analyze route photos and hold markers for grip breakdown, grade slot suggestions, and targeted hangboard focus.
+• Multi-Device Cloud Sync: Optional Google Sign-In with tenant-isolated Cloud Firestore backup.
+• Seasonal Send Dossier PDF: Export clean training and pyramid reports.
+• Edge-Depth & % BW Load Matrix: Track 20mm/15mm/10mm edge progressions.
+
+Privacy-first by design: core climbing logs, timers, and beta markups work 100% offline with zero trackers.

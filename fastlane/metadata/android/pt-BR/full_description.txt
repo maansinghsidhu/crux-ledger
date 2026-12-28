@@ -1,0 +1,16 @@
+O CruxLedger é um diário de pirâmide de graus de escalada offline, timer de repetições de hangboard e estúdio de marcação de fotos beta desenvolvido para escaladores de boulder e vias esportivas.
+
+PRINCIPAIS RECURSOS GRATUITOS (100% Offline, Sem Login Obrigatório, Zero Anúncios)
+• Pirâmide de Graus Interativa: Registre sends em tabelas unificadas de V-Scale (V0–V17), Font (4–9A) e YDS (5.6–5.15d) com pontuação ponderada de densidade e acompanhamento de equilíbrio base-ápice.
+• Timer de Hangboard com Áudio em Primeiro Plano: Contagem regressiva em arco adequada para mãos com magnésio, com sinais sonoros sintetizados, controles na tela de bloqueio, wake-lock de tela, predefinições de 7-3s/10-5s/Max-Hang e criador personalizado.
+• Tela de Foto Beta: Selecione fotos da parede com o Seletor de Fotos sem permissões do Android, dê zoom com pinça e posicione marcadores numerados de Mão, Pé, Crux e Fim com linhas de beta direcionais.
+• Atalhos Estáticos & Widget de Tela Inicial: Acesse diretamente o Timer de Hangboard ou registre um Send, e visualize a Densidade da Pirâmide direto na sua tela inicial.
+• Backups Abertos: Exporte relatórios CSV seguros para fórmulas e backups JSON a qualquer momento.
+
+CRUXLEDGER PRO (Atualização Opcional)
+• Treinador IA de Agarras & Sequência (Gemini Vision): Analise fotos de rotas e marcadores de agarras para detalhamento de pegadas, sugestões de grau e foco direcionado para hangboard.
+• Sincronización em Nuvem Multidispositivo: Login opcional com Google com backup criptografado no Cloud Firestore isolado por locatário.
+• PDF de Dossiê de Sends Sazonais: Exporte relatórios limpos de treino e pirâmide.
+• Matriz de Profundidade de Régua & Carga % PC: Acompanhe progressões em réguas de 20mm/15mm/10mm.
+
+Focado em privacidade por design: registros de escalada, timers e marcações de beta funcionam 100% offline sem rastreadores.

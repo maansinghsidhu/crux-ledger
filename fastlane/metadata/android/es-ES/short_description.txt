@@ -1,0 +1,1 @@
+Pirámide de grados offline, temporizador de tabla y editor de fotos beta.
