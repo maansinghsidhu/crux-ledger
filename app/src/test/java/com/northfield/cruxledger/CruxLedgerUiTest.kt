@@ -4,13 +4,10 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.SemanticsActions
-import androidx.compose.ui.test.assert
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextContains
-import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasTestTag
-import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -60,18 +57,25 @@ class CruxLedgerUiTest {
 
         composeRule.onNodeWithTag("pyramid_screen").performScrollToNode(hasTestTag("btn_open_log_send"))
         composeRule.onNodeWithTag("btn_open_log_send").performClick()
+        composeRule.waitForIdle()
         composeRule.onNodeWithTag("log_send_sheet").assertIsDisplayed()
 
         // Inline validation blocks empty route
-        composeRule.onNodeWithTag("btn_save_send").performClick()
+        composeRule.onNodeWithTag("btn_save_send").performScrollTo()
+        composeRule.onNodeWithTag("btn_save_send").performSemanticsAction(SemanticsActions.OnClick)
         composeRule.onNodeWithTag("log_send_sheet").assertIsDisplayed()
 
+        composeRule.onNodeWithTag("input_route_name").performScrollTo()
         composeRule.onNodeWithTag("input_route_name").performTextInput("Midnight Lightning")
+        composeRule.onNodeWithTag("input_crag_name").performScrollTo()
         composeRule.onNodeWithTag("input_crag_name").performTextInput("Camp 4")
-        composeRule.onNodeWithTag("btn_save_send").performClick()
+        composeRule.onNodeWithTag("btn_save_send").performScrollTo()
+        composeRule.onNodeWithTag("btn_save_send").performSemanticsAction(SemanticsActions.OnClick)
+        composeRule.waitForIdle()
 
         composeRule.waitUntil(timeoutMillis = 5000L) {
             runCatching {
+                composeRule.onNodeWithTag("log_send_sheet").assertDoesNotExist()
                 composeRule.onNodeWithText("Midnight Lightning").assertIsDisplayed()
                 true
             }.getOrDefault(false)
@@ -79,7 +83,7 @@ class CruxLedgerUiTest {
         composeRule.onNodeWithTag("pyramid_screen").performScrollToNode(hasTestTag("kpi_total_sends"))
         composeRule.waitUntil(timeoutMillis = 5000L) {
             runCatching {
-                composeRule.onNodeWithTag("kpi_total_sends").assert(hasAnyDescendant(hasText("1")))
+                composeRule.onNodeWithTag("kpi_total_sends").assertTextContains("1")
                 true
             }.getOrDefault(false)
         }
