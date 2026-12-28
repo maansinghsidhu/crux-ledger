@@ -29,12 +29,17 @@ appId: com.northfield.cruxledger
     id: "beta_canvas_screen"
 - tapOn:
     id: "beta_photo_canvas"
+- scroll
 - scrollUntilVisible:
     element:
       id: "btn_analyze_beta"
     direction: DOWN
 - tapOn:
     id: "btn_analyze_beta"
+- scrollUntilVisible:
+    element:
+      id: "ai_analysis_result"
+    direction: DOWN
 - assertVisible:
     id: "ai_analysis_result"
 - takeScreenshot: "03-beta-photo-markup-pro"

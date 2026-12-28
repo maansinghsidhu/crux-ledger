@@ -31,6 +31,9 @@ appId: com.northfield.cruxledger
     direction: DOWN
 - tapOn:
     id: "btn_save_send"
+- scrollUntilVisible:
+    element: "Midnight Lightning"
+    direction: DOWN
 - assertVisible: "Midnight Lightning"
 - scrollUntilVisible:
     element:
