@@ -4,10 +4,13 @@ import androidx.activity.compose.setContent
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.assert
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsOn
 import androidx.compose.ui.test.assertTextContains
+import androidx.compose.ui.test.hasAnyDescendant
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
@@ -76,7 +79,7 @@ class CruxLedgerUiTest {
         composeRule.onNodeWithTag("pyramid_screen").performScrollToNode(hasTestTag("kpi_total_sends"))
         composeRule.waitUntil(timeoutMillis = 5000L) {
             runCatching {
-                composeRule.onNodeWithTag("kpi_total_sends").assertTextContains("1")
+                composeRule.onNodeWithTag("kpi_total_sends").assert(hasAnyDescendant(hasText("1")))
                 true
             }.getOrDefault(false)
         }
