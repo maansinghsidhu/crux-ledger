@@ -29,17 +29,18 @@ appId: com.northfield.cruxledger
     id: "beta_canvas_screen"
 - tapOn:
     id: "beta_photo_canvas"
-- scroll
-- scrollUntilVisible:
-    element:
-      id: "btn_analyze_beta"
-    direction: DOWN
+- swipe:
+    start: 50%, 82%
+    end: 50%, 25%
+- assertVisible:
+    id: "btn_analyze_beta"
 - tapOn:
     id: "btn_analyze_beta"
-- scrollUntilVisible:
-    element:
+- swipe:
+    start: 50%, 82%
+    end: 50%, 35%
+- extendedWaitUntil:
+    visible:
       id: "ai_analysis_result"
-    direction: DOWN
-- assertVisible:
-    id: "ai_analysis_result"
+    timeout: 15000
 - takeScreenshot: "03-beta-photo-markup-pro"
